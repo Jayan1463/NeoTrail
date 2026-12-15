@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "NeoTrail",
+    "slug": "neotrail",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mrithyunjayanm.neotrail",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "NeoTrail uses Bluetooth to receive nearby trekker alerts and relay unanswered safety checks.",
+        "UIBackgroundModes": ["bluetooth-central", "bluetooth-peripheral"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mrithyunjayanm.neotrail",
+      "permissions": [
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_ADVERTISE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": ["neotrail", "ceraph+2b3496268c4a2707c9f4e360"],
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "NeoTrail uses your location to record hikes, follow paths and monitor trip safety.",
+          "locationAlwaysAndWhenInUsePermission": "NeoTrail records active hikes and monitors trip safety when the screen is locked.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "enableRemoteNotifications": false
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "extraProguardRules": "# Room 2.5's consumer rule keeps database classes but not their reflective constructors.\n-keep class * extends androidx.room.RoomDatabase { <init>(); }"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "29504a5e-8cac-4ce4-b016-f925e495605f"
+      }
+    },
+    "owner": "jayan-1463"
+  }
+}

@@ -1,0 +1,61 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Bulk terrain collection stays on disk, outside Git and the mobile bundle.
+datasets/dem/india/copernicus-30m/
+datasets/dem/india/copernicus-90m/
+datasets/dem/india/*.tmp
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+.rn-errors.json
+**/.ceraph/runs/
+**/.ceraph/recorded-runs/
+**/.ceraph/last-build-snapshot.json
+**/.ceraph/last-build-snapshot-ios.json
+**/.ceraph/last-build-snapshot-android.json
+**/.ceraph/_media-registries.ts
+**/.ceraph/_gallery-adapter.ts
+**/.ceraph/hooks/_registry.ts
+**/.ceraph/hooks/_manifest.json
+**/.ceraph/camera-images/_registry.ts
+**/.ceraph/camera-videos/_registry.ts
+**/.ceraph/testid-config.json

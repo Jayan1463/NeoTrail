@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "copernicus-n11e076",
+  "dataset": "Copernicus DEM · Western Ghats N11E076",
+  "source": "datasets/dem/Copernicus_DSM_COG_10_N11_00_E076_00_DEM.tif",
+  "sourceSha256": "717edb70dcd7f132ebf44466189a9f461d8137b3c36713ee407b8456f1f14884",
+  "crs": "EPSG:4326",
+  "rows": 3600,
+  "cols": 3600,
+  "bounds": {
+    "minLat": 11.000277777777779,
+    "maxLat": 12,
+    "minLon": 76,
+    "maxLon": 76.99972222222222
+  },
+  "resolutionMeters": 30.92222222222222,
+  "elevationEncoding": "int16-le",
+  "elevationScale": 0.5,
+  "nodataEncoded": -32768,
+  "quantizationErrorMeters": 0.25,
+  "minElevation": 2.5,
+  "maxElevation": 2632.650146484375,
+  "landCover": {
+    "dataset": "ESA WorldCover 2021 v200",
+    "sourceUrl": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09E075_Map.tif",
+    "year": 2021,
+    "nativeResolutionMeters": 10,
+    "sampledResolutionMeters": 30.92222222222222,
+    "attribution": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+    "classCounts": {
+      "10": 8802623,
+      "20": 45950,
+      "30": 2243431,
+      "40": 1476342,
+      "50": 279567,
+      "60": 11040,
+      "80": 100904,
+      "90": 143
+    }
+  }
+}
