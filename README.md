@@ -1,6 +1,6 @@
 # NeoTrail
 
-[![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg)](#license)
 
 NeoTrail is a hiking journal and route planner for **iOS and Android**. Compare terrain routes by distance, climb, or effort, follow a saved route, and record the hike you actually walked. The app combines a Hikez-inspired journal with TrailGuard’s routing, navigation, and safety services.
 
@@ -162,6 +162,14 @@ Describe the change and the platforms you tested. For visual changes, include sc
 
 ## License
 
-Copyright © 2026 Mrithyunjayan M. NeoTrail’s original code is available under the [MIT License](LICENSE). You may use, modify, and distribute it commercially or privately. Retain the copyright and permission notices in copies or substantial portions of the software.
+Required Notice: Copyright © 2026 Mrithyunjayan M
 
-Third-party code, map styles, and datasets retain their own terms. See the [OpenFreeMap notices](assets/maps/LICENSE-OpenFreeMap.md), [terrain sources](datasets/dem/README.md), and [Bluetooth module license](modules/trailguard-ble/LICENSE).
+NeoTrail is source-available. Mrithyunjayan M offers his original NeoTrail software under the [PolyForm Noncommercial License 1.0.0](LICENSE). It permits noncommercial use, modification, and redistribution, including personal study and hobby projects. See the license for permitted organizational uses. For commercial use outside those permissions, obtain a separate license from the rights holder.
+
+When redistributing covered software, include the license text or its URL and pass along the Required Notice above.
+
+### Earlier versions and exceptions
+
+- The [last MIT revision](https://github.com/Jayan1463/NeoTrail/tree/e59d016a7bef77c0a67b256094e25978cafa2d18) remains available under its [original MIT terms](licenses/NeoTrail-MIT.txt), including commercial reuse. This change does not withdraw permissions already granted. Later changes are not covered by that earlier grant.
+- [Expo template code](licenses/NeoTrail-MIT.txt) and the [Bluetooth module](modules/trailguard-ble/LICENSE) retain their MIT terms.
+- Third-party code, including any separately owned TrailGuard contributions, assets, and data retain their respective terms. See the [OpenFreeMap notices](assets/maps/LICENSE-OpenFreeMap.md) and [terrain sources](datasets/dem/README.md).

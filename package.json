@@ -1,7 +1,7 @@
 {
   "name": "neotrail",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "main": "expo-router/entry",
   "dependencies": {
     "@ceraph/react-native-mcp": "^1.2.3",
