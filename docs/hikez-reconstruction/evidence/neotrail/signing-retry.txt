@@ -1,0 +1,17 @@
+Retry: 2026-12-13 14:38 IST
+
+USB accessibility: reachable.
+Installed-app query: NeoTrail bundle not installed.
+Managed startup: runtime_keep_awake_unconfirmed.
+Explicit Debug native build: failed, exit code 65.
+
+Current build error: no development provisioning profile for
+com.mrithyunjayanm.neotrail. The command-line invocation does not include
+-allowProvisioningUpdates, so it cannot create a missing profile.
+
+The generated project already has CODE_SIGN_STYLE = Automatic and the
+Personal Team selected. Re-enabling that setting is not the missing step.
+
+This attempt did not report TLS failure, but it did not establish that
+authenticated Apple provisioning now succeeds. Run once from Xcode to
+complete the account owner's one-time provisioning step.

@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "code": "CERAPH_AUTHENTICATION_REQUIRED",
+  "capability": "Live styling inspection",
+  "error": "Ceraph needs a valid sign-in to verify access to Live styling inspection. Sign in, then retry the tool.",
+  "agentAction": "Relay that Ceraph needs a valid sign-in to verify this account, then use Ceraph's sign-in flow and retry the original tool. Do not misstate this authentication result as an entitlement decision."
+}

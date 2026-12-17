@@ -1,0 +1,193 @@
+{
+  "tree": [
+    {
+      "ref": "Newest first",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Newest first",
+      "value": "1",
+      "bounds": {
+        "x": 127,
+        "y": 69,
+        "width": 251,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "checkmark",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "selected",
+          "bounds": {
+            "x": 148,
+            "y": 84,
+            "width": 15,
+            "height": 13
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Oldest first",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Oldest first",
+      "bounds": {
+        "x": 127,
+        "y": 111,
+        "width": 251,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Highest rated",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Highest rated",
+      "bounds": {
+        "x": 127,
+        "y": 153,
+        "width": 251,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Longest",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Longest",
+      "bounds": {
+        "x": 127,
+        "y": 195,
+        "width": 251,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Most elevation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Most elevation",
+      "bounds": {
+        "x": 127,
+        "y": 237,
+        "width": 251,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "Newest first",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Newest first",
+      "bounds": {
+        "x": 127,
+        "y": 69,
+        "width": 251,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Oldest first",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Oldest first",
+      "bounds": {
+        "x": 127,
+        "y": 111,
+        "width": 251,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Highest rated",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Highest rated",
+      "bounds": {
+        "x": 127,
+        "y": 153,
+        "width": 251,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Longest",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Longest",
+      "bounds": {
+        "x": 127,
+        "y": 195,
+        "width": 251,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Most elevation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Most elevation",
+      "bounds": {
+        "x": 127,
+        "y": 237,
+        "width": 251,
+        "height": 42
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:34:06.324Z",
+    "capture": {
+      "id": "snapshot-74c88a18-7ffd-4a05-8c08-1df0aa235f3b",
+      "sequence": 3
+    }
+  },
+  "durationMs": 1752
+}

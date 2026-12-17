@@ -1,0 +1,385 @@
+{
+  "tree": [
+    {
+      "ref": "Standard",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Standard",
+      "value": "1",
+      "bounds": {
+        "x": 127,
+        "y": 77,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "checkmark",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "selected",
+          "bounds": {
+            "x": 148,
+            "y": 92,
+            "width": 14,
+            "height": 13
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "map",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "show map",
+          "bounds": {
+            "x": 171,
+            "y": 88,
+            "width": 22,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Satellite",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Satellite",
+      "bounds": {
+        "x": 127,
+        "y": 119,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "globe",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Globe",
+          "bounds": {
+            "x": 172,
+            "y": 130,
+            "width": 20,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Outdoor",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Outdoor",
+      "bounds": {
+        "x": 127,
+        "y": 161,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "mountain.2",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Two mountain peaks",
+          "bounds": {
+            "x": 165,
+            "y": 173,
+            "width": 34,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "IGN map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "IGN map",
+      "bounds": {
+        "x": 127,
+        "y": 203,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "map.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "show map",
+          "bounds": {
+            "x": 171,
+            "y": 214,
+            "width": 22,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "IGN aerial photo",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "IGN aerial photo",
+      "bounds": {
+        "x": 127,
+        "y": 245,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "photo",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "photo",
+          "bounds": {
+            "x": 170,
+            "y": 257,
+            "width": 24,
+            "height": 19
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "OpenStreetMap",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "OpenStreetMap",
+      "bounds": {
+        "x": 127,
+        "y": 287,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "signpost.right.and.left",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Right-pointing and left-pointing signposts",
+          "bounds": {
+            "x": 171,
+            "y": 297,
+            "width": 22,
+            "height": 23
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Kartverket",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Kartverket",
+      "bounds": {
+        "x": 127,
+        "y": 329,
+        "width": 250,
+        "height": 42
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "map.circle",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Map in a circle",
+          "bounds": {
+            "x": 172,
+            "y": 340,
+            "width": 20,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "Standard",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Standard",
+      "bounds": {
+        "x": 127,
+        "y": 77,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Satellite",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Satellite",
+      "bounds": {
+        "x": 127,
+        "y": 119,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Outdoor",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Outdoor",
+      "bounds": {
+        "x": 127,
+        "y": 161,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "IGN map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "IGN map",
+      "bounds": {
+        "x": 127,
+        "y": 203,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "IGN aerial photo",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "IGN aerial photo",
+      "bounds": {
+        "x": 127,
+        "y": 245,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "OpenStreetMap",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "OpenStreetMap",
+      "bounds": {
+        "x": 127,
+        "y": 287,
+        "width": 250,
+        "height": 42
+      }
+    },
+    {
+      "ref": "Kartverket",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Kartverket",
+      "bounds": {
+        "x": 127,
+        "y": 329,
+        "width": 250,
+        "height": 42
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:35:09.459Z",
+    "capture": {
+      "id": "snapshot-7b01dc75-b053-45d3-a197-f47303d43e0f",
+      "sequence": 10
+    }
+  },
+  "durationMs": 2116
+}

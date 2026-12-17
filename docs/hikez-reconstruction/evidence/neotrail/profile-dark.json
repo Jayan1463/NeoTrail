@@ -1,0 +1,591 @@
+{
+  "tree": [
+    {
+      "ref": "control-settings",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Settings",
+      "bounds": {
+        "x": 331,
+        "y": 62,
+        "width": 46,
+        "height": 46
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "My profile",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "My profile",
+      "value": "My profile",
+      "bounds": {
+        "x": 16,
+        "y": 119,
+        "width": 361,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Explorer",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Explorer",
+      "value": "Explorer",
+      "bounds": {
+        "x": 101,
+        "y": 190,
+        "width": 276,
+        "height": 35
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "",
+      "value": "",
+      "bounds": {
+        "x": 34,
+        "y": 199,
+        "width": 37,
+        "height": 38
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Your NeoTrail journal",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Your NeoTrail journal",
+      "value": "Your NeoTrail journal",
+      "bounds": {
+        "x": 101,
+        "y": 228,
+        "width": 276,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "",
+      "value": "",
+      "bounds": {
+        "x": 34,
+        "y": 300,
+        "width": 325,
+        "height": 25
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Made for your days outside",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Made for your days outside",
+      "value": "Made for your days outside",
+      "bounds": {
+        "x": 34,
+        "y": 332,
+        "width": 325,
+        "height": 22
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Your hikes and routes stay on this device. Keep a GPX copy of the trails that matter to you.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Your hikes and routes stay on this device. Keep a GPX copy of the trails that matter to you.",
+      "value": "Your hikes and routes stay on this device. Keep a GPX copy of the trails that matter to you.",
+      "bounds": {
+        "x": 34,
+        "y": 361,
+        "width": 325,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "All time",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "All time",
+      "value": "All time",
+      "bounds": {
+        "x": 16,
+        "y": 451,
+        "width": 361,
+        "height": 26
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "ELEVATION GAIN",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "ELEVATION GAIN",
+      "value": "ELEVATION GAIN",
+      "bounds": {
+        "x": 40,
+        "y": 517,
+        "width": 104,
+        "height": 25
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "",
+      "value": "",
+      "bounds": {
+        "x": 328,
+        "y": 517,
+        "width": 25,
+        "height": 25
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "—",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "—",
+      "value": "—",
+      "bounds": {
+        "x": 40,
+        "y": 553,
+        "width": 313,
+        "height": 80
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "0",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "0",
+      "value": "0",
+      "bounds": {
+        "x": 33,
+        "y": 685,
+        "width": 141,
+        "height": 41
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "—",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "—",
+      "value": "—",
+      "bounds": {
+        "x": 219,
+        "y": 685,
+        "width": 141,
+        "height": 41
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Hikes",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Hikes",
+      "value": "Hikes",
+      "bounds": {
+        "x": 33,
+        "y": 730,
+        "width": 141,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Distance",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Distance",
+      "value": "Distance",
+      "bounds": {
+        "x": 219,
+        "y": 730,
+        "width": 141,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "0",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "0",
+      "value": "0",
+      "bounds": {
+        "x": 33,
+        "y": 797,
+        "width": 141,
+        "height": 41
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "0 h",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "0 h",
+      "value": "0 h",
+      "bounds": {
+        "x": 219,
+        "y": 797,
+        "width": 141,
+        "height": 41
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Routes",
+      "value": "Routes",
+      "bounds": {
+        "x": 33,
+        "y": 842,
+        "width": 141,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Time outside",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Time outside",
+      "value": "Time outside",
+      "bounds": {
+        "x": 219,
+        "y": 842,
+        "width": 141,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-journal",
+      "refSource": "testID",
+      "role": "button",
+      "name": "JournalJournalJournal",
+      "nameSearchable": false,
+      "accessibilityLabel": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-map",
+      "refSource": "testID",
+      "role": "button",
+      "name": "MapMapMap",
+      "nameSearchable": false,
+      "accessibilityLabel": "Map",
+      "bounds": {
+        "x": 93,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-start",
+      "refSource": "testID",
+      "role": "button",
+      "name": "StartStartStart",
+      "nameSearchable": false,
+      "accessibilityLabel": "Start",
+      "bounds": {
+        "x": 162,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-routes",
+      "refSource": "testID",
+      "role": "button",
+      "name": "RoutesRoutesRoutes",
+      "nameSearchable": false,
+      "accessibilityLabel": "Routes",
+      "bounds": {
+        "x": 230,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-profile",
+      "refSource": "testID",
+      "role": "button",
+      "name": "ProfileProfileProfile",
+      "nameSearchable": false,
+      "accessibilityLabel": "Profile",
+      "bounds": {
+        "x": 299,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "gearshape.fill",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Gear Shape, Filled",
+      "bounds": {
+        "x": 344,
+        "y": 182,
+        "width": 26,
+        "height": 27
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "control-settings",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Settings",
+      "bounds": {
+        "x": 331,
+        "y": 62,
+        "width": 46,
+        "height": 46
+      }
+    },
+    {
+      "ref": "tab-journal",
+      "refSource": "testID",
+      "role": "button",
+      "name": "JournalJournalJournal",
+      "bounds": {
+        "x": 25,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-map",
+      "refSource": "testID",
+      "role": "button",
+      "name": "MapMapMap",
+      "bounds": {
+        "x": 93,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-start",
+      "refSource": "testID",
+      "role": "button",
+      "name": "StartStartStart",
+      "bounds": {
+        "x": 162,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-routes",
+      "refSource": "testID",
+      "role": "button",
+      "name": "RoutesRoutesRoutes",
+      "bounds": {
+        "x": 230,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-profile",
+      "refSource": "testID",
+      "role": "button",
+      "name": "ProfileProfileProfile",
+      "bounds": {
+        "x": 299,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    }
+  ],
+  "testIdCoverage": 1,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "full",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T09:41:49.036Z",
+    "capture": {
+      "id": "snapshot-c246a5f8-ae13-486f-b23e-6c57445991a6",
+      "sequence": 37
+    }
+  },
+  "durationMs": 1115
+}

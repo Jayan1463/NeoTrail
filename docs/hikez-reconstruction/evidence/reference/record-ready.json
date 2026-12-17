@@ -1,0 +1,576 @@
+{
+  "tree": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:21",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 329,
+            "y": 67,
+            "width": 48,
+            "height": 48
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "map",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Show Map",
+              "bounds": {
+                "x": 344,
+                "y": 82,
+                "width": 18,
+                "height": 17
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Collapse stats",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Collapse stats",
+      "bounds": {
+        "x": 16,
+        "y": 479,
+        "width": 361,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "00:00, Duration",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "00:00, Duration",
+      "value": "00:00, Duration",
+      "bounds": {
+        "x": 122,
+        "y": 495,
+        "width": 149,
+        "height": 85
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "00:00",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "00:00",
+          "value": "00:00",
+          "bounds": {
+            "x": 122,
+            "y": 495,
+            "width": 149,
+            "height": 70
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Duration",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Duration",
+          "value": "Duration",
+          "bounds": {
+            "x": 171,
+            "y": 564,
+            "width": 51,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "0, m, Distance",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "0, m, Distance",
+      "value": "0, m, Distance",
+      "bounds": {
+        "x": 32,
+        "y": 599,
+        "width": 52,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "0",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "0",
+          "value": "0",
+          "bounds": {
+            "x": 32,
+            "y": 599,
+            "width": 14,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "m",
+          "value": "m",
+          "bounds": {
+            "x": 49,
+            "y": 607,
+            "width": 13,
+            "height": 19
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Distance",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Distance",
+          "value": "Distance",
+          "bounds": {
+            "x": 32,
+            "y": 629,
+            "width": 52,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "0, m, Elevation gain",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "0, m, Elevation gain",
+      "value": "0, m, Elevation gain",
+      "bounds": {
+        "x": 122,
+        "y": 599,
+        "width": 74,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "0",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "0",
+          "value": "0",
+          "bounds": {
+            "x": 122,
+            "y": 599,
+            "width": 15,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "m",
+          "value": "m",
+          "bounds": {
+            "x": 139,
+            "y": 607,
+            "width": 14,
+            "height": 19
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Elevation gain",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Elevation gain",
+          "value": "Elevation gain",
+          "bounds": {
+            "x": 122,
+            "y": 629,
+            "width": 74,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "410, m, Altitude",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "410, m, Altitude",
+      "value": "410, m, Altitude",
+      "bounds": {
+        "x": 205,
+        "y": 599,
+        "width": 58,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "410",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "410",
+          "value": "410",
+          "bounds": {
+            "x": 205,
+            "y": 599,
+            "width": 42,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "m",
+          "value": "m",
+          "bounds": {
+            "x": 249,
+            "y": 607,
+            "width": 14,
+            "height": 19
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Altitude",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Altitude",
+          "value": "Altitude",
+          "bounds": {
+            "x": 205,
+            "y": 629,
+            "width": 46,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "9.0, km/h, Speed",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "9.0, km/h, Speed",
+      "value": "9.0, km/h, Speed",
+      "bounds": {
+        "x": 287,
+        "y": 599,
+        "width": 71,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "9.0",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "9.0",
+          "value": "9.0",
+          "bounds": {
+            "x": 287,
+            "y": 599,
+            "width": 34,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "km/h",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "km/h",
+          "value": "km/h",
+          "bounds": {
+            "x": 323,
+            "y": 607,
+            "width": 35,
+            "height": 19
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Speed",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Speed",
+          "value": "Speed",
+          "bounds": {
+            "x": 287,
+            "y": 629,
+            "width": 40,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Start recording",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start recording",
+      "bounds": {
+        "x": 158,
+        "y": 694,
+        "width": 77,
+        "height": 76
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Start",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Start",
+      "value": "Start",
+      "bounds": {
+        "x": 165,
+        "y": 778,
+        "width": 63,
+        "height": 24
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "ax:21",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "Collapse stats",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Collapse stats",
+      "bounds": {
+        "x": 16,
+        "y": 479,
+        "width": 361,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Start recording",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start recording",
+      "bounds": {
+        "x": 158,
+        "y": 694,
+        "width": 77,
+        "height": 76
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:35:42.659Z",
+    "capture": {
+      "id": "snapshot-241083eb-f88e-4259-9f21-e965a3b7d3c8",
+      "sequence": 14
+    }
+  },
+  "durationMs": 2333
+}

@@ -1,0 +1,323 @@
+{
+  "tree": [
+    {
+      "ref": "Sheet Grabber",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sheet Grabber",
+      "value": "Expanded",
+      "bounds": {
+        "x": 146,
+        "y": 55,
+        "width": 101,
+        "height": 24
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Search for a place",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Search for a place",
+      "value": "Search for a place",
+      "bounds": {
+        "x": 16,
+        "y": 80,
+        "width": 231,
+        "height": 34
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 333,
+        "y": 75,
+        "width": 44,
+        "height": 44
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "magnifyingglass",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Search",
+      "bounds": {
+        "x": 31,
+        "y": 151,
+        "width": 16,
+        "height": 16
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Search for a place",
+      "refSource": "ax-id",
+      "role": "textInput",
+      "name": "Search for a place",
+      "placeholder": "Village, hut, lake, summit…",
+      "value": "Village, hut, lake, summit…",
+      "bounds": {
+        "x": 56,
+        "y": 148,
+        "width": 307,
+        "height": 22
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "A village, a hut, a lake, a summit, a park or a mountain range: the map goes there, without placing a point.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "A village, a hut, a lake, a summit, a park or a mountain range: the map goes there, without placing a point.",
+      "value": "A village, a hut, a lake, a summit, a park or a mountain range: the map goes there, without placing a point.",
+      "bounds": {
+        "x": 16,
+        "y": 199,
+        "width": 361,
+        "height": 38
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "shift",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "shift",
+      "value": "1",
+      "bounds": {
+        "x": 4,
+        "y": 683,
+        "width": 51,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Search",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "search",
+      "bounds": {
+        "x": 294,
+        "y": 737,
+        "width": 97,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Emoji",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Emoji",
+      "bounds": {
+        "x": 8,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "dictation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Dictate",
+      "bounds": {
+        "x": 316,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "dictation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Dictate",
+      "bounds": {
+        "x": 316,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "Sheet Grabber",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sheet Grabber",
+      "bounds": {
+        "x": 146,
+        "y": 55,
+        "width": 101,
+        "height": 24
+      }
+    },
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 333,
+        "y": 75,
+        "width": 44,
+        "height": 44
+      }
+    },
+    {
+      "ref": "Search for a place",
+      "refSource": "ax-id",
+      "role": "textInput",
+      "name": "Search for a place",
+      "bounds": {
+        "x": 56,
+        "y": 148,
+        "width": 307,
+        "height": 22
+      }
+    },
+    {
+      "ref": "shift",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "shift",
+      "bounds": {
+        "x": 4,
+        "y": 683,
+        "width": 51,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Search",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "search",
+      "bounds": {
+        "x": 294,
+        "y": 737,
+        "width": 97,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Emoji",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Emoji",
+      "bounds": {
+        "x": 8,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      }
+    },
+    {
+      "ref": "dictation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Dictate",
+      "bounds": {
+        "x": 316,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      }
+    },
+    {
+      "ref": "dictation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Dictate",
+      "bounds": {
+        "x": 316,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:36:20.075Z",
+    "capture": {
+      "id": "snapshot-a2121ab9-6be3-4007-858f-03bc7e4a4db3",
+      "sequence": 18
+    }
+  },
+  "durationMs": 7025
+}

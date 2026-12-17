@@ -1,0 +1,448 @@
+{
+  "tree": [
+    {
+      "ref": "New hike",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "New hike",
+      "value": "New hike",
+      "bounds": {
+        "x": 160,
+        "y": 71,
+        "width": 73,
+        "height": 20
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 343,
+        "y": 63,
+        "width": 25,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Trail",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Trail",
+      "value": "Trail",
+      "bounds": {
+        "x": 16,
+        "y": 131,
+        "width": 25,
+        "height": 15
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Photos",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Photos",
+      "value": "Photos",
+      "bounds": {
+        "x": 139,
+        "y": 131,
+        "width": 42,
+        "height": 15
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Notes",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Notes",
+      "value": "Notes",
+      "bounds": {
+        "x": 262,
+        "y": 131,
+        "width": 36,
+        "height": 15
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Trail details",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Trail details",
+      "value": "Trail details",
+      "bounds": {
+        "x": 16,
+        "y": 162,
+        "width": 145,
+        "height": 33
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Import your track and fill in the basics",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Import your track and fill in the basics",
+      "value": "Import your track and fill in the basics",
+      "bounds": {
+        "x": 16,
+        "y": 198,
+        "width": 254,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Import a GPX file, Tap to browse your files, .gpx",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX file, Tap to browse your files, .gpx",
+      "bounds": {
+        "x": 16,
+        "y": 239,
+        "width": 361,
+        "height": 183
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "doc.badge.arrow.up",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Document With An Upward Arrow Badge",
+          "bounds": {
+            "x": 181,
+            "y": 278,
+            "width": 26,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Import a GPX file",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Import a GPX file",
+          "value": "Import a GPX file",
+          "bounds": {
+            "x": 130,
+            "y": 331,
+            "width": 133,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Tap to browse your files",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Tap to browse your files",
+          "value": "Tap to browse your files",
+          "bounds": {
+            "x": 115,
+            "y": 353,
+            "width": 163,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": ".gpx",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": ".gpx",
+          "value": ".gpx",
+          "bounds": {
+            "x": 184,
+            "y": 383,
+            "width": 25,
+            "height": 15
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Trail name",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Trail name",
+      "value": "Trail name",
+      "bounds": {
+        "x": 16,
+        "y": 446,
+        "width": 71,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "ax:32",
+      "refSource": "synthetic",
+      "role": "textInput",
+      "name": "e.g. Tour du Mont-Blanc",
+      "value": "e.g. Tour du Mont-Blanc",
+      "bounds": {
+        "x": 30,
+        "y": 482,
+        "width": 333,
+        "height": 23
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "The name that will appear in your journal.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "The name that will appear in your journal.",
+      "value": "The name that will appear in your journal.",
+      "bounds": {
+        "x": 16,
+        "y": 523,
+        "width": 277,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Hike date",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Hike date",
+      "value": "Hike date",
+      "bounds": {
+        "x": 16,
+        "y": 581,
+        "width": 66,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Date Picker",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Date Picker",
+      "value": "13 Dec 2026",
+      "bounds": {
+        "x": 256,
+        "y": 572,
+        "width": 121,
+        "height": 35
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Continue",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Continue",
+      "bounds": {
+        "x": 16,
+        "y": 758,
+        "width": 361,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": false,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Continue",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Continue",
+          "value": "Continue",
+          "bounds": {
+            "x": 147,
+            "y": 774,
+            "width": 72,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": false,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "arrow.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Right",
+          "bounds": {
+            "x": 228,
+            "y": 778,
+            "width": 16,
+            "height": 13
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": false,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 343,
+        "y": 63,
+        "width": 25,
+        "height": 36
+      }
+    },
+    {
+      "ref": "Import a GPX file, Tap to browse your files, .gpx",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX file, Tap to browse your files, .gpx",
+      "bounds": {
+        "x": 16,
+        "y": 239,
+        "width": 361,
+        "height": 183
+      }
+    },
+    {
+      "ref": "ax:32",
+      "refSource": "synthetic",
+      "role": "textInput",
+      "name": "e.g. Tour du Mont-Blanc",
+      "bounds": {
+        "x": 30,
+        "y": 482,
+        "width": 333,
+        "height": 23
+      }
+    },
+    {
+      "ref": "Date Picker",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Date Picker",
+      "bounds": {
+        "x": 256,
+        "y": 572,
+        "width": 121,
+        "height": 35
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:34:41.179Z",
+    "capture": {
+      "id": "snapshot-d124636d-f70d-48bd-81e2-3b874f00c33b",
+      "sequence": 7
+    }
+  },
+  "durationMs": 2402
+}

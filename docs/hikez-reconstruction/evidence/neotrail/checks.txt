@@ -1,0 +1,19 @@
+Final verification: 2026-12-13, Asia/Kolkata
+
+npm test: PASS, 9 tests, 0 failures.
+- Recovery freezes elapsed time and preserves points.
+- Corrupt backups are rejected.
+- Stale timestamps and invalid state transitions are ignored.
+- Date-line distances are handled.
+- Pause/resume excludes paused time and recording gaps.
+- GPX round trip preserves names, coordinates, and elevation.
+- Invalid XML, entities and invalid coordinates are rejected.
+- Namespaced route files are accepted.
+- Discontinuous segments survive export without phantom distance.
+
+Node emitted MODULE_TYPELESS_PACKAGE_JSON advisory for the TypeScript test import; tests passed.
+
+npm run typecheck: PASS (exit 0).
+npm run lint: PASS (exit 0, no warnings).
+Native installation: BLOCKED by Xcode provisioning TLS failure.
+No NeoTrail UI workflow is marked physically verified.

@@ -1,0 +1,1966 @@
+{
+  "checkedAt": "2026-12-13T16:07:16.791Z",
+  "checked": 178,
+  "expected": 772,
+  "failed": [],
+  "tiles": [
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N08_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N08_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        475.4442443847656,
+        452.5029296875,
+        469.8677978515625,
+        446.2223205566406
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N09_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        -0.8611935973167419,
+        -1.4130994081497192,
+        -1.0477606058120728,
+        -1.0149136781692505
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N09_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        189.06202697753906,
+        190.3330535888672,
+        190.20594787597656,
+        191.0496063232422
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N10_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        289.0334167480469,
+        281.7026672363281,
+        290.435546875,
+        287.2213439941406
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N10_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        294.3801574707031,
+        294.1465148925781,
+        294.2061767578125,
+        293.8929443359375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N11_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        963.15771484375,
+        962.535400390625,
+        971.4022216796875,
+        967.5797729492188
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N11_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        199.7613983154297,
+        199.36175537109375,
+        199.44796752929688,
+        199.01495361328125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N12_00_E075_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        198.25404357910156,
+        197.6577911376953,
+        205.3226776123047,
+        207.9964599609375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N13_00_E075_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        804.2113037109375,
+        803.965576171875,
+        803.4370727539062,
+        803.3731689453125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N14_00_E075_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        594.40283203125,
+        594.1434326171875,
+        594.375,
+        594.1589965820312
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N17_00_E073_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        30.136802673339844,
+        21.912649154663086,
+        25.886262893676758,
+        20.197614669799805
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N17_00_E082_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        46.23941421508789,
+        45.834293365478516,
+        46.15016555786133,
+        45.57933807373047
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N17_00_E083_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N18_00_E073_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        624.2863159179688,
+        624.8442993164062,
+        624.915771484375,
+        623.28759765625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N18_00_E082_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        860.59765625,
+        861.28076171875,
+        857.4258422851562,
+        858.7064819335938
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N18_00_E083_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        87.5501480102539,
+        88.7785415649414,
+        87.45060729980469,
+        88.15474700927734
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N21_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1063.8690185546875,
+        1064.9169921875,
+        1065.4578857421875,
+        1064.08056640625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N21_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        419.2283630371094,
+        418.8692321777344,
+        419.79217529296875,
+        419.7633972167969
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N22_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        303.259765625,
+        302.51763916015625,
+        303.4049987792969,
+        302.8526611328125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N22_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        697.2113647460938,
+        690.9181518554688,
+        700.238525390625,
+        694.995361328125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N22_00_E092_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        249.7974090576172,
+        242.11839294433594,
+        241.88668823242188,
+        237.89047241210938
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N22_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2260.443603515625,
+        2254.901123046875,
+        2269.19384765625,
+        2265.55322265625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N23_00_E092_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        697.5037841796875,
+        678.9994506835938,
+        679.58642578125,
+        664.2276000976562
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N23_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1380.6904296875,
+        1389.4117431640625,
+        1380.5169677734375,
+        1390.6263427734375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E072_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        263.7214050292969,
+        263.6220397949219,
+        263.892822265625,
+        264.30279541015625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E073_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        596.0645141601562,
+        590.9747314453125,
+        598.5803833007812,
+        593.3475341796875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        395.0531005859375,
+        395.0050354003906,
+        395.38946533203125,
+        395.4005432128906
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E079_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        384.2811584472656,
+        382.4786071777344,
+        394.0292053222656,
+        390.645751953125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        616.169677734375,
+        601.9287109375,
+        631.11328125,
+        615.60400390625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N24_00_E094_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        188.09616088867188,
+        188.3104705810547,
+        188.0414276123047,
+        188.66041564941406
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E072_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        155.2743682861328,
+        156.02244567871094,
+        154.69400024414062,
+        156.35552978515625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E073_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        282.8940734863281,
+        282.7843322753906,
+        282.6406555175781,
+        283.001953125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E090_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        516.4384765625,
+        511.1191101074219,
+        524.4561157226562,
+        520.1544799804688
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E091_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1639.3570556640625,
+        1653.8297119140625,
+        1631.09033203125,
+        1649.0654296875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        481.4626159667969,
+        479.7210998535156,
+        479.19329833984375,
+        479.1571960449219
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N25_00_E094_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1350.054443359375,
+        1342.8240966796875,
+        1344.857666015625,
+        1340.657958984375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N26_00_E087_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        74.1800765991211,
+        74.06732177734375,
+        74.08526611328125,
+        74.068603515625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N26_00_E088_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        87.56552124023438,
+        88.52643585205078,
+        87.74519348144531,
+        89.07193756103516
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N26_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        604.1807861328125,
+        602.6983642578125,
+        608.1011962890625,
+        601.1329956054688
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N26_00_E094_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        649.5995483398438,
+        654.8984375,
+        637.3883666992188,
+        648.1611328125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E087_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3135.099853515625,
+        3151.2255859375,
+        3126.19970703125,
+        3139.9453125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E088_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1734.9578857421875,
+        1723.8785400390625,
+        1719.9970703125,
+        1709.5372314453125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E091_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2104.172119140625,
+        2096.240966796875,
+        2118.234130859375,
+        2118.905029296875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E092_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2276.445556640625,
+        2271.728759765625,
+        2286.87109375,
+        2274.317138671875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1687.1885986328125,
+        1695.2073974609375,
+        1698.7308349609375,
+        1710.255615234375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E094_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        107.22279357910156,
+        107.02569580078125,
+        106.78959655761719,
+        106.83145904541016
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N27_00_E095_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        129.55056762695312,
+        129.67752075195312,
+        129.0340576171875,
+        129.22427368164062
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E087_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4156.5,
+        4156.5,
+        4156.5,
+        4156.5
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E088_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4871.59033203125,
+        4868.9716796875,
+        4865.1259765625,
+        4862.974609375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E091_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        5287.1337890625,
+        5285.185546875,
+        5285.32763671875,
+        5283.21728515625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E092_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4824.2470703125,
+        4814.578125,
+        4822.2578125,
+        4817.158203125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E093_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3222.168701171875,
+        3225.3984375,
+        3241.683349609375,
+        3242.17626953125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E094_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1453.4559326171875,
+        1449.70751953125,
+        1454.8262939453125,
+        1451.2838134765625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N28_00_E095_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1945.0687255859375,
+        1948.1773681640625,
+        1934.0645751953125,
+        1937.5390625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N29_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        254.1552734375,
+        253.48973083496094,
+        253.70838928222656,
+        255.1726837158203
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N29_00_E079_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        985.03955078125,
+        985.3622436523438,
+        984.5604858398438,
+        984.6923217773438
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N29_00_E080_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1924.244140625,
+        1938.0567626953125,
+        1926.574462890625,
+        1936.5146484375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N30_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        1421.3948974609375,
+        1440.183837890625,
+        1439.45166015625,
+        1461.3919677734375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N30_00_E079_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2079.543212890625,
+        2100.507568359375,
+        2093.023681640625,
+        2112.649658203125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N30_00_E080_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        6029.19873046875,
+        6029.52197265625,
+        6011.578125,
+        6010.57177734375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N31_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        705.156005859375,
+        711.6604614257812,
+        707.046142578125,
+        711.8324584960938
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N31_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2765.845703125,
+        2771.122314453125,
+        2748.06689453125,
+        2756.562744140625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N31_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3990.18994140625,
+        3967.572021484375,
+        3974.23583984375,
+        3952.7373046875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N31_00_E079_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3862.509765625,
+        3823.390625,
+        3834.463134765625,
+        3789.08447265625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N31_00_E080_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4683.89306640625,
+        4684.0712890625,
+        4684.66455078125,
+        4684.65380859375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N32_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2522.505126953125,
+        2534.3466796875,
+        2528.933349609375,
+        2537.34326171875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N32_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4726.560546875,
+        4722.8369140625,
+        4749.04931640625,
+        4749.25732421875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N32_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        5547.1259765625,
+        5565.46142578125,
+        5539.0595703125,
+        5558.45751953125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N33_00_E074_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3524.28515625,
+        3519.282958984375,
+        3520.1181640625,
+        3514.310302734375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N33_00_E075_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3247.017578125,
+        3238.734619140625,
+        3233.890625,
+        3229.5615234375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N33_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        5194.6982421875,
+        5196.22900390625,
+        5183.0224609375,
+        5186.56005859375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N33_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4583.6005859375,
+        4600.20849609375,
+        4584.912109375,
+        4601.53662109375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N33_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        5437.84228515625,
+        5437.75830078125,
+        5438.0302734375,
+        5437.58984375
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N34_00_E074_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        2410.793212890625,
+        2415.799560546875,
+        2444.87841796875,
+        2446.197998046875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N34_00_E075_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4215.41015625,
+        4196.4814453125,
+        4225.82470703125,
+        4205.69384765625
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N34_00_E076_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        3482.908447265625,
+        3492.6396484375,
+        3480.58349609375,
+        3498.705810546875
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N34_00_E077_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        4618.64501953125,
+        4627.591796875,
+        4614.001953125,
+        4621.3095703125
+      ]
+    },
+    {
+      "file": "copernicus-30m/Copernicus_DSM_COG_10_N34_00_E078_00_DEM.tif",
+      "rows": 3600,
+      "cols": 3600,
+      "sampleElevationsMeters": [
+        5543.33984375,
+        5550.14697265625,
+        5551.23193359375,
+        5560.0625
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E072_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        736.42919921875,
+        751.20458984375,
+        746.1110229492188,
+        778.2774658203125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E081_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        66.8327407836914,
+        63.868492126464844,
+        69.84054565429688,
+        69.24833679199219
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N06_00_E095_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E072_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        540.0496215820312,
+        488.21453857421875,
+        556.147705078125,
+        506.54693603515625
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E081_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        165.81167602539062,
+        187.91822814941406,
+        148.8898162841797,
+        168.95384216308594
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N07_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        469.16552734375,
+        425.694091796875,
+        467.54718017578125,
+        446.6923828125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        88.5662612915039,
+        89.67445373535156,
+        89.59309387207031,
+        91.88235473632812
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E081_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N08_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        -0.7193135619163513,
+        -0.410721093416214,
+        1.9646363258361816,
+        1.6228584051132202
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        189.6752166748047,
+        190.86135864257812,
+        191.07803344726562,
+        186.31300354003906
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        44.108253479003906,
+        44.1676139831543,
+        44.2962532043457,
+        44.273094177246094
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N09_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E072_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        289.8802490234375,
+        272.4867858886719,
+        317.5463562011719,
+        319.31494140625
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        294.2313537597656,
+        294.13507080078125,
+        293.8768005371094,
+        293.7962951660156
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        162.25137329101562,
+        162.30142211914062,
+        162.01622009277344,
+        161.88388061523438
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        5.669256687164307,
+        5.653111934661865,
+        5.655895709991455,
+        5.6971635818481445
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N10_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E072_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        964.8695068359375,
+        972.5880737304688,
+        981.4912719726562,
+        974.2630615234375
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        199.78262329101562,
+        197.75494384765625,
+        198.55580139160156,
+        197.04513549804688
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        345.78594970703125,
+        347.0302429199219,
+        344.34814453125,
+        346.8084411621094
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        16.51659393310547,
+        16.216773986816406,
+        16.596206665039062,
+        16.258310317993164
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N11_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E071_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E074_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        195.72869873046875,
+        189.64015197753906,
+        181.3609619140625,
+        188.068359375
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        782.0349731445312,
+        775.57958984375,
+        783.455078125,
+        777.548828125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        754.6101684570312,
+        773.3220825195312,
+        741.39990234375,
+        767.690673828125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        420.7369079589844,
+        418.4127197265625,
+        419.2759094238281,
+        417.29388427734375
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        103.07025146484375,
+        102.7490005493164,
+        102.04981994628906,
+        101.5568618774414
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N12_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E074_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        805.3363647460938,
+        803.5958862304688,
+        799.1765747070312,
+        796.6904296875
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        739.8927612304688,
+        737.1722412109375,
+        743.1068115234375,
+        740.6715087890625
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        746.219482421875,
+        746.8685913085938,
+        741.921875,
+        743.0987548828125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        767.9271240234375,
+        766.0271606445312,
+        759.3880004882812,
+        757.0363159179688
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        207.46795654296875,
+        208.34414672851562,
+        252.09300231933594,
+        249.1652374267578
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E092_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E094_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N13_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E074_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        52.05039596557617,
+        69.1690902709961,
+        48.50959777832031,
+        62.88466262817383
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        594.386474609375,
+        594.11572265625,
+        593.4800415039062,
+        593.5913696289062
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        610.1400756835938,
+        612.6420288085938,
+        609.7037353515625,
+        609.8110961914062
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        418.3785095214844,
+        417.3198547363281,
+        419.0498352050781,
+        417.5132751464844
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        212.2383575439453,
+        235.924072265625,
+        227.76559448242188,
+        258.49261474609375
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        64.4598159790039,
+        63.416221618652344,
+        64.790771484375,
+        63.736812591552734
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E093_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N14_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E074_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        708.0591430664062,
+        702.0298461914062,
+        701.4644775390625,
+        702.7539672851562
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        604.5863647460938,
+        604.3402709960938,
+        605.9638061523438,
+        605.219970703125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        429.3434143066406,
+        428.7646179199219,
+        430.8867492675781,
+        430.51788330078125
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E077_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        416.1671447753906,
+        415.3295593261719,
+        415.6405944824219,
+        414.8294982910156
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E078_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        207.4945831298828,
+        208.93878173828125,
+        207.6319580078125,
+        208.69361877441406
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        125.7749252319336,
+        126.66150665283203,
+        124.63026428222656,
+        124.4754638671875
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E080_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E081_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E094_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E095_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N15_00_E097_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E073_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        158.88223266601562,
+        162.06736755371094,
+        157.45387268066406,
+        159.41571044921875
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E074_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        571.3276977539062,
+        573.220947265625,
+        572.344970703125,
+        575.3152465820312
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E075_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        537.9796752929688,
+        538.1441040039062,
+        539.0054931640625,
+        539.2179565429688
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E076_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        473.89324951171875,
+        475.88818359375,
+        471.23553466796875,
+        473.3143005371094
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E079_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        136.92588806152344,
+        136.76048278808594,
+        137.87582397460938,
+        137.72999572753906
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E081_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        2.2487659454345703,
+        3.1480724811553955,
+        2.3462178707122803,
+        3.179945707321167
+      ]
+    },
+    {
+      "file": "copernicus-90m/Copernicus_DSM_COG_30_N16_00_E082_00_DEM.tif",
+      "rows": 1200,
+      "cols": 1200,
+      "sampleElevationsMeters": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

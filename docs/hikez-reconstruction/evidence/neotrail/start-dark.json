@@ -1,0 +1,379 @@
+{
+  "tree": [
+    {
+      "ref": "Start",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Start",
+      "value": "Start",
+      "bounds": {
+        "x": 16,
+        "y": 119,
+        "width": 361,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Just walk",
+      "bounds": {
+        "x": 16,
+        "y": 181,
+        "width": 175,
+        "height": 220
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 1,
+        "totalOccurrences": 4
+      },
+      "children": []
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::2",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Follow a route",
+      "bounds": {
+        "x": 202,
+        "y": 181,
+        "width": 175,
+        "height": 220
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 2,
+        "totalOccurrences": 4
+      },
+      "children": []
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::3",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Plan a route",
+      "bounds": {
+        "x": 16,
+        "y": 412,
+        "width": 175,
+        "height": 220
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 3,
+        "totalOccurrences": 4
+      },
+      "children": []
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::4",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Import a hike",
+      "bounds": {
+        "x": 202,
+        "y": 412,
+        "width": 175,
+        "height": 220
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 4,
+        "totalOccurrences": 4
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-journal",
+      "refSource": "testID",
+      "role": "button",
+      "name": "JournalJournalJournal",
+      "nameSearchable": false,
+      "accessibilityLabel": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-map",
+      "refSource": "testID",
+      "role": "button",
+      "name": "MapMapMap",
+      "nameSearchable": false,
+      "accessibilityLabel": "Map",
+      "bounds": {
+        "x": 93,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-start",
+      "refSource": "testID",
+      "role": "button",
+      "name": "StartStartStart",
+      "nameSearchable": false,
+      "accessibilityLabel": "Start",
+      "bounds": {
+        "x": 162,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-routes",
+      "refSource": "testID",
+      "role": "button",
+      "name": "RoutesRoutesRoutes",
+      "nameSearchable": false,
+      "accessibilityLabel": "Routes",
+      "bounds": {
+        "x": 230,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "tab-profile",
+      "refSource": "testID",
+      "role": "button",
+      "name": "ProfileProfileProfile",
+      "nameSearchable": false,
+      "accessibilityLabel": "Profile",
+      "bounds": {
+        "x": 299,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "gearshape.fill",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Gear Shape, Filled",
+      "bounds": {
+        "x": 344,
+        "y": 182,
+        "width": 26,
+        "height": 27
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Just walk",
+      "bounds": {
+        "x": 16,
+        "y": 181,
+        "width": 175,
+        "height": 220
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 1,
+        "totalOccurrences": 4
+      }
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::2",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Follow a route",
+      "bounds": {
+        "x": 202,
+        "y": 181,
+        "width": 175,
+        "height": 220
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 2,
+        "totalOccurrences": 4
+      }
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::3",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Plan a route",
+      "bounds": {
+        "x": 16,
+        "y": 412,
+        "width": 175,
+        "height": 220
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 3,
+        "totalOccurrences": 4
+      }
+    },
+    {
+      "ref": "cer_src-app-tabs-start_51_11_8987ea8c33::4",
+      "refSource": "testID",
+      "role": "button",
+      "name": "Import a hike",
+      "bounds": {
+        "x": 202,
+        "y": 412,
+        "width": 175,
+        "height": 220
+      },
+      "collision": {
+        "baseRef": "cer_src-app-tabs-start_51_11_8987ea8c33",
+        "occurrence": 4,
+        "totalOccurrences": 4
+      }
+    },
+    {
+      "ref": "tab-journal",
+      "refSource": "testID",
+      "role": "button",
+      "name": "JournalJournalJournal",
+      "bounds": {
+        "x": 25,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-map",
+      "refSource": "testID",
+      "role": "button",
+      "name": "MapMapMap",
+      "bounds": {
+        "x": 93,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-start",
+      "refSource": "testID",
+      "role": "button",
+      "name": "StartStartStart",
+      "bounds": {
+        "x": 162,
+        "y": 771,
+        "width": 69,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-routes",
+      "refSource": "testID",
+      "role": "button",
+      "name": "RoutesRoutesRoutes",
+      "bounds": {
+        "x": 230,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    },
+    {
+      "ref": "tab-profile",
+      "refSource": "testID",
+      "role": "button",
+      "name": "ProfileProfileProfile",
+      "bounds": {
+        "x": 299,
+        "y": 771,
+        "width": 70,
+        "height": 52
+      }
+    }
+  ],
+  "testIdCoverage": 1,
+  "testIdCollisions": 1,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "full",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T09:41:18.709Z",
+    "capture": {
+      "id": "snapshot-f89461dc-d9df-42fe-8f0c-0d209e9e4045",
+      "sequence": 35
+    }
+  },
+  "durationMs": 678
+}

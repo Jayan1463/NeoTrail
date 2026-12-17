@@ -1,0 +1,2134 @@
+{
+  "tree": [
+    {
+      "ref": "BackButton",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Settings",
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "width": 44,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Navigation",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Navigation",
+      "value": "Navigation",
+      "bounds": {
+        "x": 152,
+        "y": 70,
+        "width": 89,
+        "height": 22
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Physical profile, Fill this in for more accurate calories",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Physical profile, Fill this in for more accurate calories",
+      "bounds": {
+        "x": -102,
+        "y": -25,
+        "width": 361,
+        "height": 59
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Physical profile",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Physical profile",
+          "value": "Physical profile",
+          "bounds": {
+            "x": -44,
+            "y": -14,
+            "width": 118,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": -1,
+            "width": 8,
+            "height": 12
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Fill this in for more accurate calories",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Fill this in for more accurate calories",
+          "value": "Fill this in for more accurate calories",
+          "bounds": {
+            "x": -44,
+            "y": 7,
+            "width": 215,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Language",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Language",
+      "value": "Language",
+      "bounds": {
+        "x": -44,
+        "y": 51,
+        "width": 76,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Language",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Language",
+      "value": "Auto",
+      "bounds": {
+        "x": 196,
+        "y": 39,
+        "width": 47,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:44",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 196,
+            "y": 39,
+            "width": 47,
+            "height": 45
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "Auto",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Auto",
+              "value": "Auto",
+              "bounds": {
+                "x": 196,
+                "y": 52,
+                "width": 33,
+                "height": 19
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "chevron.up.chevron.down",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Up And Down Chevrons",
+              "bounds": {
+                "x": 234,
+                "y": 56,
+                "width": 8,
+                "height": 11
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Units",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Units",
+      "value": "Auto",
+      "bounds": {
+        "x": 196,
+        "y": 94,
+        "width": 47,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:49",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 196,
+            "y": 94,
+            "width": 47,
+            "height": 45
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "Auto",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Auto",
+              "value": "Auto",
+              "bounds": {
+                "x": 196,
+                "y": 107,
+                "width": 33,
+                "height": 19
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "chevron.up.chevron.down",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Up And Down Chevrons",
+              "bounds": {
+                "x": 234,
+                "y": 111,
+                "width": 8,
+                "height": 12
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Map orientation",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Map orientation",
+      "value": "Map orientation",
+      "bounds": {
+        "x": -44,
+        "y": 161,
+        "width": 121,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Map orientation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map orientation",
+      "value": "Heading",
+      "bounds": {
+        "x": 172,
+        "y": 149,
+        "width": 71,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:54",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 172,
+            "y": 149,
+            "width": 71,
+            "height": 45
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "Heading",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Heading",
+              "value": "Heading",
+              "bounds": {
+                "x": 172,
+                "y": 162,
+                "width": 57,
+                "height": 19
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "chevron.up.chevron.down",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Up And Down Chevrons",
+              "bounds": {
+                "x": 234,
+                "y": 166,
+                "width": 8,
+                "height": 12
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Add to Health",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Add to Health",
+      "value": "1",
+      "bounds": {
+        "x": -86,
+        "y": 211,
+        "width": 329,
+        "height": 31
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Add to Health",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Add to Health",
+          "value": "Add to Health",
+          "bounds": {
+            "x": -44,
+            "y": 216,
+            "width": 106,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "ax:60",
+          "refSource": "synthetic",
+          "role": "switch",
+          "value": "1",
+          "bounds": {
+            "x": 182,
+            "y": 212,
+            "width": 63,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Health: your new hikes are added as workouts, with their route. With Apple Watch, Hikez also reads your heart rate, calories and steps during the hike, and sends them to no one.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Health: your new hikes are added as workouts, with their route. With Apple Watch, Hikez also reads your heart rate, calories and steps during the hike, and sends them to no one.",
+      "value": "Health: your new hikes are added as workouts, with their route. With Apple Watch, Hikez also reads your heart rate, calories and steps during the hike, and sends them to no one.",
+      "bounds": {
+        "x": -98,
+        "y": 261,
+        "width": 344,
+        "height": 64
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Off-trail alert, When you stray from the track",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Off-trail alert, When you stray from the track",
+      "bounds": {
+        "x": -102,
+        "y": 378,
+        "width": 361,
+        "height": 59
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Off-trail alert",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Off-trail alert",
+          "value": "Off-trail alert",
+          "bounds": {
+            "x": -44,
+            "y": 389,
+            "width": 98,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": 402,
+            "width": 8,
+            "height": 11
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "When you stray from the track",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "When you stray from the track",
+          "value": "When you stray from the track",
+          "bounds": {
+            "x": -44,
+            "y": 410,
+            "width": 180,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Offline maps, Navigate without signal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Offline maps, Navigate without signal",
+      "bounds": {
+        "x": -102,
+        "y": 437,
+        "width": 361,
+        "height": 59
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Offline maps",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Offline maps",
+          "value": "Offline maps",
+          "bounds": {
+            "x": -44,
+            "y": 448,
+            "width": 100,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": 461,
+            "width": 8,
+            "height": 11
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Navigate without signal",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Navigate without signal",
+          "value": "Navigate without signal",
+          "bounds": {
+            "x": -44,
+            "y": 469,
+            "width": 138,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Backup and data, iCloud on",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Backup and data, iCloud on",
+      "bounds": {
+        "x": -102,
+        "y": 549,
+        "width": 361,
+        "height": 58
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Backup and data",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Backup and data",
+          "value": "Backup and data",
+          "bounds": {
+            "x": -44,
+            "y": 560,
+            "width": 131,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": 572,
+            "width": 8,
+            "height": 12
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "iCloud on",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "iCloud on",
+          "value": "iCloud on",
+          "bounds": {
+            "x": -44,
+            "y": 581,
+            "width": 57,
+            "height": 15
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Usage statistics",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Usage statistics",
+      "value": "1",
+      "bounds": {
+        "x": -86,
+        "y": 620,
+        "width": 329,
+        "height": 30
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Usage statistics",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Usage statistics",
+          "value": "Usage statistics",
+          "bounds": {
+            "x": -44,
+            "y": 625,
+            "width": 125,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "ax:82",
+          "refSource": "synthetic",
+          "role": "switch",
+          "value": "1",
+          "bounds": {
+            "x": 182,
+            "y": 621,
+            "width": 63,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Usage statistics: anonymous and aggregated, to improve the app. No location, trail name or notes.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Usage statistics: anonymous and aggregated, to improve the app. No location, trail name or notes.",
+      "value": "Usage statistics: anonymous and aggregated, to improve the app. No location, trail name or notes.",
+      "bounds": {
+        "x": -98,
+        "y": 670,
+        "width": 338,
+        "height": 31
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Ideas and bugs, Write straight to the developer",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Ideas and bugs, Write straight to the developer",
+      "bounds": {
+        "x": -102,
+        "y": 754,
+        "width": 361,
+        "height": 59
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Ideas and bugs",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Ideas and bugs",
+          "value": "Ideas and bugs",
+          "bounds": {
+            "x": -44,
+            "y": 765,
+            "width": 119,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": 778,
+            "width": 8,
+            "height": 12
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Write straight to the developer",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Write straight to the developer",
+          "value": "Write straight to the developer",
+          "bounds": {
+            "x": -44,
+            "y": 786,
+            "width": 181,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Legal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Legal",
+      "bounds": {
+        "x": -102,
+        "y": 813,
+        "width": 361,
+        "height": 55
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "chevron.right",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Forward",
+          "bounds": {
+            "x": 235,
+            "y": 835,
+            "width": 8,
+            "height": 12
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "OFF-TRAIL ALERT",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "OFF-TRAIL ALERT",
+      "value": "OFF-TRAIL ALERT",
+      "bounds": {
+        "x": 16,
+        "y": 129,
+        "width": 361,
+        "height": 23
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Off-trail alert",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Off-trail alert",
+      "value": "1",
+      "bounds": {
+        "x": 20,
+        "y": 163,
+        "width": 357,
+        "height": 29
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "bell.badge",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Bell With A Notification Badge",
+          "bounds": {
+            "x": 20,
+            "y": 168,
+            "width": 17,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Off-trail alert",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Off-trail alert",
+          "value": "Off-trail alert",
+          "bounds": {
+            "x": 52,
+            "y": 167,
+            "width": 98,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "ax:128",
+          "refSource": "synthetic",
+          "role": "switch",
+          "value": "1",
+          "bounds": {
+            "x": 316,
+            "y": 163,
+            "width": 63,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Vibration and sound when you drift off the track",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Vibration and sound when you drift off the track",
+      "value": "Vibration and sound when you drift off the track",
+      "bounds": {
+        "x": 52,
+        "y": 199,
+        "width": 322,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "ruler",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Ruler With Measurement Marks",
+      "bounds": {
+        "x": 17,
+        "y": 246,
+        "width": 22,
+        "height": 10
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Alert distance",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Alert distance",
+      "value": "Alert distance",
+      "bounds": {
+        "x": 52,
+        "y": 241,
+        "width": 108,
+        "height": 20
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "200 m",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "200 m",
+      "value": "200 m",
+      "bounds": {
+        "x": 327,
+        "y": 241,
+        "width": 50,
+        "height": 20
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "100 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "100 m",
+      "bounds": {
+        "x": 19,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "200 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "200 m",
+      "value": "1",
+      "bounds": {
+        "x": 138,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "500 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "500 m",
+      "bounds": {
+        "x": 257,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Alert sound",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Alert sound",
+      "value": "1",
+      "bounds": {
+        "x": 18,
+        "y": 335,
+        "width": 359,
+        "height": 28
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "speaker.wave.2",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Volume High",
+          "bounds": {
+            "x": 18,
+            "y": 341,
+            "width": 20,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Alert sound",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Alert sound",
+          "value": "Alert sound",
+          "bounds": {
+            "x": 52,
+            "y": 339,
+            "width": 89,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "ax:139",
+          "refSource": "synthetic",
+          "role": "switch",
+          "value": "1",
+          "bounds": {
+            "x": 316,
+            "y": 335,
+            "width": 63,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Plays a sound as well as vibrating",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Plays a sound as well as vibrating",
+      "value": "Plays a sound as well as vibrating",
+      "bounds": {
+        "x": 52,
+        "y": 371,
+        "width": 227,
+        "height": 18
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Vibration and sound when you go beyond the chosen distance. Repeats every 2 minutes (5 times max) while you stay off trail.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Vibration and sound when you go beyond the chosen distance. Repeats every 2 minutes (5 times max) while you stay off trail.",
+      "value": "Vibration and sound when you go beyond the chosen distance. Repeats every 2 minutes (5 times max) while you stay off trail.",
+      "bounds": {
+        "x": 16,
+        "y": 412,
+        "width": 347,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "DEVIATION ZONES",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "DEVIATION ZONES",
+      "value": "DEVIATION ZONES",
+      "bounds": {
+        "x": 16,
+        "y": 491,
+        "width": 361,
+        "height": 23
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Green zone: on trail, No alert, < 50 m",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Green zone: on trail, No alert, < 50 m",
+      "value": "Green zone: on trail, No alert, < 50 m",
+      "bounds": {
+        "x": 16,
+        "y": 526,
+        "width": 361,
+        "height": 50
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Green zone: on trail",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Green zone: on trail",
+          "value": "Green zone: on trail",
+          "bounds": {
+            "x": 52,
+            "y": 526,
+            "width": 151,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "< 50 m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "< 50 m",
+          "value": "< 50 m",
+          "bounds": {
+            "x": 329,
+            "y": 537,
+            "width": 41,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "No alert",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "No alert",
+          "value": "No alert",
+          "bounds": {
+            "x": 52,
+            "y": 546,
+            "width": 54,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Yellow zone: slight drift, Light vibration, 50 m – 200 m",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Yellow zone: slight drift, Light vibration, 50 m – 200 m",
+      "value": "Yellow zone: slight drift, Light vibration, 50 m – 200 m",
+      "bounds": {
+        "x": 16,
+        "y": 587,
+        "width": 361,
+        "height": 50
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Yellow zone: slight drift",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Yellow zone: slight drift",
+          "value": "Yellow zone: slight drift",
+          "bounds": {
+            "x": 52,
+            "y": 587,
+            "width": 179,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "50 m – 200 m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "50 m – 200 m",
+          "value": "50 m – 200 m",
+          "bounds": {
+            "x": 289,
+            "y": 598,
+            "width": 80,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Light vibration",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Light vibration",
+          "value": "Light vibration",
+          "bounds": {
+            "x": 52,
+            "y": 607,
+            "width": 94,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Red zone: off trail, Strong vibration + sound, > 200 m",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Red zone: off trail, Strong vibration + sound, > 200 m",
+      "value": "Red zone: off trail, Strong vibration + sound, > 200 m",
+      "bounds": {
+        "x": 16,
+        "y": 648,
+        "width": 361,
+        "height": 50
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Red zone: off trail",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Red zone: off trail",
+          "value": "Red zone: off trail",
+          "bounds": {
+            "x": 52,
+            "y": 648,
+            "width": 136,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "> 200 m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "> 200 m",
+          "value": "> 200 m",
+          "bounds": {
+            "x": 321,
+            "y": 659,
+            "width": 48,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Strong vibration + sound",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Strong vibration + sound",
+          "value": "Strong vibration + sound",
+          "bounds": {
+            "x": 52,
+            "y": 668,
+            "width": 166,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "HOW IT WORKS",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "HOW IT WORKS",
+      "value": "HOW IT WORKS",
+      "bounds": {
+        "x": 16,
+        "y": 730,
+        "width": 361,
+        "height": 23
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Vibration works even with the phone on silent.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Vibration works even with the phone on silent.",
+      "value": "Vibration works even with the phone on silent.",
+      "bounds": {
+        "x": 16,
+        "y": 764,
+        "width": 361,
+        "height": 57
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Vibration works even with the phone on silent.",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Vibration works even with the phone on silent.",
+          "value": "Vibration works even with the phone on silent.",
+          "bounds": {
+            "x": 52,
+            "y": 764,
+            "width": 286,
+            "height": 45
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "waveform",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Audio Recording",
+          "bounds": {
+            "x": 21,
+            "y": 779,
+            "width": 14,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "An arrow on the map points continuously towards the nearest trail.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "An arrow on the map points continuously towards the nearest trail.",
+      "value": "An arrow on the map points continuously towards the nearest trail.",
+      "bounds": {
+        "x": 16,
+        "y": 832,
+        "width": 361,
+        "height": 57
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "An arrow on the map points continuously towards the nearest trail.",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "An arrow on the map points continuously towards the nearest trail.",
+          "value": "An arrow on the map points continuously towards the nearest trail.",
+          "bounds": {
+            "x": 52,
+            "y": 832,
+            "width": 295,
+            "height": 45
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "arrow.up.circle",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Arrow Up Circle",
+          "bounds": {
+            "x": 20,
+            "y": 847,
+            "width": 16,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Journal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "book",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "bookmark",
+          "bounds": {
+            "x": 51,
+            "y": 780,
+            "width": 32,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "map",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "show map",
+          "bounds": {
+            "x": 116,
+            "y": 779,
+            "width": 31,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "plus.circle.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "add",
+          "bounds": {
+            "x": 182,
+            "y": 779,
+            "width": 29,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "folder",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "move",
+          "bounds": {
+            "x": 245,
+            "y": 780,
+            "width": 33,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "value": "1",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "person.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Person silhouette, filled",
+          "bounds": {
+            "x": 313,
+            "y": 780,
+            "width": 26,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "BackButton",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Settings",
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "width": 44,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Physical profile, Fill this in for more accurate calories",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Physical profile, Fill this in for more accurate calories",
+      "bounds": {
+        "x": -102,
+        "y": -25,
+        "width": 361,
+        "height": 59
+      }
+    },
+    {
+      "ref": "Language",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Language",
+      "bounds": {
+        "x": 196,
+        "y": 39,
+        "width": 47,
+        "height": 45
+      }
+    },
+    {
+      "ref": "ax:44",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 196,
+        "y": 39,
+        "width": 47,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Units",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Units",
+      "bounds": {
+        "x": 196,
+        "y": 94,
+        "width": 47,
+        "height": 45
+      }
+    },
+    {
+      "ref": "ax:49",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 196,
+        "y": 94,
+        "width": 47,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Map orientation",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map orientation",
+      "bounds": {
+        "x": 172,
+        "y": 149,
+        "width": 71,
+        "height": 45
+      }
+    },
+    {
+      "ref": "ax:54",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 172,
+        "y": 149,
+        "width": 71,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Add to Health",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Add to Health",
+      "bounds": {
+        "x": -86,
+        "y": 211,
+        "width": 329,
+        "height": 31
+      }
+    },
+    {
+      "ref": "ax:60",
+      "refSource": "synthetic",
+      "role": "switch",
+      "bounds": {
+        "x": 182,
+        "y": 212,
+        "width": 63,
+        "height": 29
+      }
+    },
+    {
+      "ref": "Off-trail alert, When you stray from the track",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Off-trail alert, When you stray from the track",
+      "bounds": {
+        "x": -102,
+        "y": 378,
+        "width": 361,
+        "height": 59
+      }
+    },
+    {
+      "ref": "Offline maps, Navigate without signal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Offline maps, Navigate without signal",
+      "bounds": {
+        "x": -102,
+        "y": 437,
+        "width": 361,
+        "height": 59
+      }
+    },
+    {
+      "ref": "Backup and data, iCloud on",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Backup and data, iCloud on",
+      "bounds": {
+        "x": -102,
+        "y": 549,
+        "width": 361,
+        "height": 58
+      }
+    },
+    {
+      "ref": "Usage statistics",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Usage statistics",
+      "bounds": {
+        "x": -86,
+        "y": 620,
+        "width": 329,
+        "height": 30
+      }
+    },
+    {
+      "ref": "ax:82",
+      "refSource": "synthetic",
+      "role": "switch",
+      "bounds": {
+        "x": 182,
+        "y": 621,
+        "width": 63,
+        "height": 28
+      }
+    },
+    {
+      "ref": "Ideas and bugs, Write straight to the developer",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Ideas and bugs, Write straight to the developer",
+      "bounds": {
+        "x": -102,
+        "y": 754,
+        "width": 361,
+        "height": 59
+      }
+    },
+    {
+      "ref": "Legal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Legal",
+      "bounds": {
+        "x": -102,
+        "y": 813,
+        "width": 361,
+        "height": 55
+      }
+    },
+    {
+      "ref": "Off-trail alert",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Off-trail alert",
+      "bounds": {
+        "x": 20,
+        "y": 163,
+        "width": 357,
+        "height": 29
+      }
+    },
+    {
+      "ref": "ax:128",
+      "refSource": "synthetic",
+      "role": "switch",
+      "bounds": {
+        "x": 316,
+        "y": 163,
+        "width": 63,
+        "height": 29
+      }
+    },
+    {
+      "ref": "100 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "100 m",
+      "bounds": {
+        "x": 19,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      }
+    },
+    {
+      "ref": "200 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "200 m",
+      "bounds": {
+        "x": 138,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      }
+    },
+    {
+      "ref": "500 m",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "500 m",
+      "bounds": {
+        "x": 257,
+        "y": 270,
+        "width": 117,
+        "height": 44
+      }
+    },
+    {
+      "ref": "Alert sound",
+      "refSource": "ax-id",
+      "role": "switch",
+      "name": "Alert sound",
+      "bounds": {
+        "x": 18,
+        "y": 335,
+        "width": 359,
+        "height": 28
+      }
+    },
+    {
+      "ref": "ax:139",
+      "refSource": "synthetic",
+      "role": "switch",
+      "bounds": {
+        "x": 316,
+        "y": 335,
+        "width": 63,
+        "height": 28
+      }
+    },
+    {
+      "ref": "Journal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:37:38.299Z",
+    "capture": {
+      "id": "snapshot-fe7d847c-e1ce-40d9-b13d-81982220a5dc",
+      "sequence": 25
+    }
+  },
+  "durationMs": 1505
+}

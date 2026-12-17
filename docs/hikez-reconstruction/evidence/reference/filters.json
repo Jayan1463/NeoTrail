@@ -1,0 +1,171 @@
+{
+  "tree": [
+    {
+      "ref": "Sheet Grabber",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sheet Grabber",
+      "value": "Half screen",
+      "bounds": {
+        "x": 148,
+        "y": 399,
+        "width": 97,
+        "height": 24
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Filters",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Filters",
+      "value": "Filters",
+      "bounds": {
+        "x": 23,
+        "y": 426,
+        "width": 76,
+        "height": 32
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Hikez Pro only",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Hikez Pro only",
+      "value": "Hikez Pro only",
+      "bounds": {
+        "x": 73,
+        "y": 488,
+        "width": 109,
+        "height": 20
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Filter by period, distance, elevation gain, season and rating.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Filter by period, distance, elevation gain, season and rating.",
+      "value": "Filter by period, distance, elevation gain, season and rating.",
+      "bounds": {
+        "x": 73,
+        "y": 509,
+        "width": 265,
+        "height": 37
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Go Pro",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Go Pro",
+      "bounds": {
+        "x": 73,
+        "y": 556,
+        "width": 77,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Unlock filters with Hikez Pro",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Unlock filters with Hikez Pro",
+      "bounds": {
+        "x": 23,
+        "y": 625,
+        "width": 347,
+        "height": 831
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "Sheet Grabber",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sheet Grabber",
+      "bounds": {
+        "x": 148,
+        "y": 399,
+        "width": 97,
+        "height": 24
+      }
+    },
+    {
+      "ref": "Go Pro",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Go Pro",
+      "bounds": {
+        "x": 73,
+        "y": 556,
+        "width": 77,
+        "height": 36
+      }
+    },
+    {
+      "ref": "Unlock filters with Hikez Pro",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Unlock filters with Hikez Pro",
+      "bounds": {
+        "x": 23,
+        "y": 625,
+        "width": 347,
+        "height": 831
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:34:25.862Z",
+    "capture": {
+      "id": "snapshot-83f1a6e3-83cb-4f98-88c5-f95340505094",
+      "sequence": 5
+    }
+  },
+  "durationMs": 1781
+}

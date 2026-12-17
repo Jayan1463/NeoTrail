@@ -1,0 +1,590 @@
+{
+  "tree": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Search for a place",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Search for a place",
+      "bounds": {
+        "x": 72,
+        "y": 67,
+        "width": 241,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "magnifyingglass",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Search",
+          "bounds": {
+            "x": 87,
+            "y": 83,
+            "width": 16,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "square.2.layers.3d",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map and places",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "scope",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Crosshair",
+      "bounds": {
+        "x": 329,
+        "y": 123,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "location",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "My location",
+      "bounds": {
+        "x": 329,
+        "y": 179,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "arrow.uturn.backward",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Undo the last step",
+      "bounds": {
+        "x": 276,
+        "y": 499,
+        "width": 52,
+        "height": 49
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": false,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "arrow.uturn.forward",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Redo",
+      "bounds": {
+        "x": 329,
+        "y": 499,
+        "width": 52,
+        "height": 49
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": false,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Map credits",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map credits",
+      "bounds": {
+        "x": 12,
+        "y": 512,
+        "width": 125,
+        "height": 23
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "hand.tap",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Hand Tapping",
+      "bounds": {
+        "x": 29,
+        "y": 572,
+        "width": 18,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Tap the map to place your start",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Tap the map to place your start",
+      "value": "Tap the map to place your start",
+      "bounds": {
+        "x": 55,
+        "y": 572,
+        "width": 246,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Start",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "value": "Address or point on the map",
+      "bounds": {
+        "x": 28,
+        "y": 606,
+        "width": 337,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Start, Address or point on the map",
+          "refSource": "ax-id",
+          "role": "button",
+          "name": "Start, Address or point on the map",
+          "bounds": {
+            "x": 28,
+            "y": 606,
+            "width": 337,
+            "height": 52
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "A",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "A",
+              "value": "A",
+              "bounds": {
+                "x": 40,
+                "y": 619,
+                "width": 26,
+                "height": 26
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "Start",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Start",
+              "value": "Start",
+              "bounds": {
+                "x": 74,
+                "y": 614,
+                "width": 29,
+                "height": 16
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "Address or point on the map",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Address or point on the map",
+              "value": "Address or point on the map",
+              "bounds": {
+                "x": 74,
+                "y": 629,
+                "width": 220,
+                "height": 21
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "magnifyingglass",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Search",
+              "bounds": {
+                "x": 337,
+                "y": 625,
+                "width": 15,
+                "height": 15
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Finish",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Finish",
+      "value": "Address or point on the map",
+      "bounds": {
+        "x": 28,
+        "y": 666,
+        "width": 337,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "Finish, Address or point on the map",
+          "refSource": "ax-id",
+          "role": "button",
+          "name": "Finish, Address or point on the map",
+          "bounds": {
+            "x": 28,
+            "y": 666,
+            "width": 337,
+            "height": 52
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "B",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "B",
+              "value": "B",
+              "bounds": {
+                "x": 40,
+                "y": 679,
+                "width": 26,
+                "height": 26
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "Finish",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Finish",
+              "value": "Finish",
+              "bounds": {
+                "x": 74,
+                "y": 674,
+                "width": 35,
+                "height": 16
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "Address or point on the map",
+              "refSource": "ax-id",
+              "role": "text",
+              "name": "Address or point on the map",
+              "value": "Address or point on the map",
+              "bounds": {
+                "x": 74,
+                "y": 689,
+                "width": 220,
+                "height": 21
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            },
+            {
+              "ref": "magnifyingglass",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Search",
+              "bounds": {
+                "x": 337,
+                "y": 685,
+                "width": 15,
+                "height": 15
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "The route planner can get things wrong: a calculated route is not a 100% reliable source. Check it on a map and find out about conditions before you set off.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "The route planner can get things wrong: a calculated route is not a 100% reliable source. Check it on a map and find out about conditions before you set off.",
+      "value": "The route planner can get things wrong: a calculated route is not a 100% reliable source. Check it on a map and find out about conditions before you set off.",
+      "bounds": {
+        "x": 28,
+        "y": 730,
+        "width": 320,
+        "height": 47
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "Search for a place",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Search for a place",
+      "bounds": {
+        "x": 72,
+        "y": 67,
+        "width": 241,
+        "height": 48
+      }
+    },
+    {
+      "ref": "square.2.layers.3d",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map and places",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "scope",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Crosshair",
+      "bounds": {
+        "x": 329,
+        "y": 123,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "location",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "My location",
+      "bounds": {
+        "x": 329,
+        "y": 179,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "Map credits",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map credits",
+      "bounds": {
+        "x": 12,
+        "y": 512,
+        "width": 125,
+        "height": 23
+      }
+    },
+    {
+      "ref": "Start",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 28,
+        "y": 606,
+        "width": 337,
+        "height": 52
+      }
+    },
+    {
+      "ref": "Start, Address or point on the map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start, Address or point on the map",
+      "bounds": {
+        "x": 28,
+        "y": 606,
+        "width": 337,
+        "height": 52
+      }
+    },
+    {
+      "ref": "Finish",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Finish",
+      "bounds": {
+        "x": 28,
+        "y": 666,
+        "width": 337,
+        "height": 52
+      }
+    },
+    {
+      "ref": "Finish, Address or point on the map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Finish, Address or point on the map",
+      "bounds": {
+        "x": 28,
+        "y": 666,
+        "width": 337,
+        "height": 52
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:36:04.507Z",
+    "capture": {
+      "id": "snapshot-780e3034-c732-4387-b4a4-0f84ad00653c",
+      "sequence": 17
+    }
+  },
+  "durationMs": 5278
+}

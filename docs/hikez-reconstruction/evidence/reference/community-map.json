@@ -1,0 +1,698 @@
+{
+  "tree": [
+    {
+      "ref": "My hikes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "My hikes",
+      "bounds": {
+        "x": 20,
+        "y": 71,
+        "width": 106,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "figure.hiking",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Figure Trekking",
+          "bounds": {
+            "x": 35,
+            "y": 82,
+            "width": 10,
+            "height": 15
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "My hikes",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "My hikes",
+          "value": "My hikes",
+          "bounds": {
+            "x": 50,
+            "y": 80,
+            "width": 62,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Community",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Community",
+      "value": "1",
+      "bounds": {
+        "x": 125,
+        "y": 71,
+        "width": 138,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "person.3",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Three People",
+          "bounds": {
+            "x": 141,
+            "y": 83,
+            "width": 23,
+            "height": 12
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "Community",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "Community",
+          "value": "Community",
+          "bounds": {
+            "x": 170,
+            "y": 80,
+            "width": 79,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 333,
+        "y": 67,
+        "width": 44,
+        "height": 44
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:32",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 333,
+            "y": 67,
+            "width": 44,
+            "height": 44
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "map",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Show Map",
+              "bounds": {
+                "x": 347,
+                "y": 81,
+                "width": 17,
+                "height": 16
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Hide",
+      "bounds": {
+        "x": 329,
+        "y": 577,
+        "width": 44,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "person.2",
+      "refSource": "ax-id",
+      "role": "image",
+      "name": "Two People",
+      "bounds": {
+        "x": 32,
+        "y": 593,
+        "width": 26,
+        "height": 17
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Join the community",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Join the community",
+      "value": "Join the community",
+      "bounds": {
+        "x": 68,
+        "y": 589,
+        "width": 152,
+        "height": 21
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "To also see the routes shared by Hikez hikers.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "To also see the routes shared by Hikez hikers.",
+      "value": "To also see the routes shared by Hikez hikers.",
+      "bounds": {
+        "x": 68,
+        "y": 611,
+        "width": 226,
+        "height": 39
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Join",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Join",
+      "bounds": {
+        "x": 68,
+        "y": 661,
+        "width": 59,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "No Hikez routes here",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "No Hikez routes here",
+      "bounds": {
+        "x": 72,
+        "y": 717,
+        "width": 201,
+        "height": 40
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "point.topleft.down.to.point.bottomright.curvepath",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Downward Point At The Top-Left Corner Of To Point At The Bottom-Right Corner Of Curvepath",
+          "bounds": {
+            "x": 90,
+            "y": 730,
+            "width": 13,
+            "height": 15
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "No Hikez routes here",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "No Hikez routes here",
+          "value": "No Hikez routes here",
+          "bounds": {
+            "x": 111,
+            "y": 728,
+            "width": 146,
+            "height": 18
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "line.3.horizontal.decrease",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Filters",
+      "bounds": {
+        "x": 280,
+        "y": 717,
+        "width": 41,
+        "height": 40
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "book.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "book",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "bookmark",
+          "bounds": {
+            "x": 51,
+            "y": 780,
+            "width": 32,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "value": "1",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "map.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "show map",
+          "bounds": {
+            "x": 116,
+            "y": 779,
+            "width": 31,
+            "height": 27
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "plus.circle.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "add",
+          "bounds": {
+            "x": 182,
+            "y": 779,
+            "width": 29,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "folder",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "move",
+          "bounds": {
+            "x": 245,
+            "y": 780,
+            "width": 33,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "person",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Person silhouette",
+          "bounds": {
+            "x": 312,
+            "y": 780,
+            "width": 27,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "My hikes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "My hikes",
+      "bounds": {
+        "x": 20,
+        "y": 71,
+        "width": 106,
+        "height": 36
+      }
+    },
+    {
+      "ref": "Community",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Community",
+      "bounds": {
+        "x": 125,
+        "y": 71,
+        "width": 138,
+        "height": 36
+      }
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 333,
+        "y": 67,
+        "width": 44,
+        "height": 44
+      }
+    },
+    {
+      "ref": "ax:32",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 333,
+        "y": 67,
+        "width": 44,
+        "height": 44
+      }
+    },
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Hide",
+      "bounds": {
+        "x": 329,
+        "y": 577,
+        "width": 44,
+        "height": 45
+      }
+    },
+    {
+      "ref": "Join",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Join",
+      "bounds": {
+        "x": 68,
+        "y": 661,
+        "width": 59,
+        "height": 36
+      }
+    },
+    {
+      "ref": "No Hikez routes here",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "No Hikez routes here",
+      "bounds": {
+        "x": 72,
+        "y": 717,
+        "width": 201,
+        "height": 40
+      }
+    },
+    {
+      "ref": "line.3.horizontal.decrease",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Filters",
+      "bounds": {
+        "x": 280,
+        "y": 717,
+        "width": 41,
+        "height": 40
+      }
+    },
+    {
+      "ref": "book.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:35:22.931Z",
+    "capture": {
+      "id": "snapshot-61ffe30e-09eb-4010-b822-19acdb6ce18c",
+      "sequence": 12
+    }
+  },
+  "durationMs": 1113
+}

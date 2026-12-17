@@ -1,0 +1,704 @@
+[
+  {
+    "file": "filters.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#CCC5B5",
+        "pixels": 1327080
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 641821
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 396550
+      },
+      {
+        "hex": "#D29A55",
+        "pixels": 345915
+      },
+      {
+        "hex": "#C2BAA6",
+        "pixels": 57771
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56625
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 33623
+      },
+      {
+        "hex": "#1B1606",
+        "pixels": 18742
+      }
+    ]
+  },
+  {
+    "file": "off-trail-settings.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2398920
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 117683
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 60966
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56285
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 37676
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 31162
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 29317
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 17353
+      }
+    ]
+  },
+  {
+    "file": "community-map.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#F0FFE0",
+        "pixels": 228629
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 201846
+      },
+      {
+        "hex": "#F5E8CE",
+        "pixels": 63374
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56522
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 49916
+      },
+      {
+        "hex": "#78CAF2",
+        "pixels": 47025
+      },
+      {
+        "hex": "#76C9F3",
+        "pixels": 40842
+      },
+      {
+        "hex": "#E6FCD6",
+        "pixels": 40185
+      }
+    ]
+  },
+  {
+    "file": "planner-search.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1534500
+      },
+      {
+        "hex": "#E2E2E4",
+        "pixels": 529089
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 429671
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 140205
+      },
+      {
+        "hex": "#000000",
+        "pixels": 75169
+      },
+      {
+        "hex": "#007BFE",
+        "pixels": 33503
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 16151
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 14270
+      }
+    ]
+  },
+  {
+    "file": "settings.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1251171
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 1049012
+      },
+      {
+        "hex": "#F9E8CE",
+        "pixels": 162868
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56528
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 50689
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 37745
+      },
+      {
+        "hex": "#56632E",
+        "pixels": 33307
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 32595
+      }
+    ]
+  },
+  {
+    "file": "map.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 342031
+      },
+      {
+        "hex": "#F0FFE0",
+        "pixels": 243114
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 86471
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 57743
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56675
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 56042
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 53227
+      },
+      {
+        "hex": "#E6FCD6",
+        "pixels": 36984
+      }
+    ]
+  },
+  {
+    "file": "offline.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2015392
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 485855
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56465
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 55820
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 35795
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 33295
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 27766
+      },
+      {
+        "hex": "#EADFCC",
+        "pixels": 25556
+      }
+    ]
+  },
+  {
+    "file": "record-collapsed.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#F7F7EF",
+        "pixels": 1006005
+      },
+      {
+        "hex": "#FFF2D7",
+        "pixels": 492058
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 310818
+      },
+      {
+        "hex": "#F4E9D6",
+        "pixels": 219626
+      },
+      {
+        "hex": "#F0F0EE",
+        "pixels": 136913
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 72253
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56646
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 44483
+      }
+    ]
+  },
+  {
+    "file": "initial.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2364143
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 197369
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 86788
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56619
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 25791
+      },
+      {
+        "hex": "#FFF5DE",
+        "pixels": 18627
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 16919
+      },
+      {
+        "hex": "#FFF9E3",
+        "pixels": 16592
+      }
+    ]
+  },
+  {
+    "file": "settings-lower.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#F6E9CF",
+        "pixels": 1109238
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1052698
+      },
+      {
+        "hex": "#FFF0D5",
+        "pixels": 75136
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 66081
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56285
+      },
+      {
+        "hex": "#FEF1D6",
+        "pixels": 53688
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 45230
+      },
+      {
+        "hex": "#FFF1D6",
+        "pixels": 42783
+      }
+    ]
+  },
+  {
+    "file": "planner.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 151353
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 103486
+      },
+      {
+        "hex": "#F5E8CE",
+        "pixels": 81063
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 69781
+      },
+      {
+        "hex": "#FBF0DD",
+        "pixels": 62708
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56717
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 56623
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 46404
+      }
+    ]
+  },
+  {
+    "file": "sort.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1704058
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 188287
+      },
+      {
+        "hex": "#FFF9E3",
+        "pixels": 163182
+      },
+      {
+        "hex": "#FEFAE4",
+        "pixels": 153247
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 73517
+      },
+      {
+        "hex": "#FEF8E0",
+        "pixels": 61367
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56675
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 52380
+      }
+    ]
+  },
+  {
+    "file": "routes.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2436556
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 187168
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 71975
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56611
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 22081
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 19328
+      },
+      {
+        "hex": "#FFF5DE",
+        "pixels": 16539
+      },
+      {
+        "hex": "#BFAF8E",
+        "pixels": 14148
+      }
+    ]
+  },
+  {
+    "file": "profile.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1354887
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 699381
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 535283
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56587
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 53062
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 39461
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 19757
+      },
+      {
+        "hex": "#EFDCBA",
+        "pixels": 11519
+      }
+    ]
+  },
+  {
+    "file": "add-past-hike.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1918927
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 687959
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 186993
+      },
+      {
+        "hex": "#000000",
+        "pixels": 58921
+      },
+      {
+        "hex": "#EFE6D5",
+        "pixels": 30876
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 26453
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 20318
+      },
+      {
+        "hex": "#958057",
+        "pixels": 13319
+      }
+    ]
+  },
+  {
+    "file": "map-layers.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 340509
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 79417
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56585
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 47370
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 46655
+      },
+      {
+        "hex": "#F0FFE0",
+        "pixels": 45788
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 43232
+      },
+      {
+        "hex": "#FAFFE1",
+        "pixels": 29972
+      }
+    ]
+  },
+  {
+    "file": "record-ready.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#F7F7EF",
+        "pixels": 927345
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 339612
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 216134
+      },
+      {
+        "hex": "#F0F0EE",
+        "pixels": 186175
+      },
+      {
+        "hex": "#EBF2E0",
+        "pixels": 150170
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 89129
+      },
+      {
+        "hex": "#E7F0DD",
+        "pixels": 83491
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 59262
+      }
+    ]
+  },
+  {
+    "file": "start.png",
+    "width": 1178,
+    "height": 2556,
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1392134
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 417616
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 295195
+      },
+      {
+        "hex": "#56632E",
+        "pixels": 265052
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 66154
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56646
+      },
+      {
+        "hex": "#E9D9B8",
+        "pixels": 39670
+      },
+      {
+        "hex": "#EBDBB8",
+        "pixels": 22567
+      }
+    ]
+  }
+]

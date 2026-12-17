@@ -1,0 +1,3560 @@
+[
+  {
+    "file": "add-past-hike.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1918927
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 687959
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 186993
+      },
+      {
+        "hex": "#000000",
+        "pixels": 58921
+      },
+      {
+        "hex": "#EFE6D5",
+        "pixels": 30876
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 26453
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 20318
+      },
+      {
+        "hex": "#958057",
+        "pixels": 13319
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 6783
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 3280
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 2238,
+        "width": 1178,
+        "height": 318,
+        "pixelArea": 373109
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2235,
+        "pixelArea": 2629418
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Close",
+        "bounds": {
+          "x": 343,
+          "y": 63,
+          "width": 25,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Import a GPX file, Tap to browse your files, .gpx",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Import a GPX file, Tap to browse your files, .gpx",
+        "bounds": {
+          "x": 16,
+          "y": 239,
+          "width": 361,
+          "height": 183
+        }
+      },
+      {
+        "ref": "ax:32",
+        "refSource": "synthetic",
+        "role": "textInput",
+        "name": "e.g. Tour du Mont-Blanc",
+        "bounds": {
+          "x": 30,
+          "y": 482,
+          "width": 333,
+          "height": 23
+        }
+      },
+      {
+        "ref": "Date Picker",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Date Picker",
+        "bounds": {
+          "x": 256,
+          "y": 572,
+          "width": 121,
+          "height": 35
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "community-map.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#F0FFE0",
+        "pixels": 228629
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 201846
+      },
+      {
+        "hex": "#F5E8CE",
+        "pixels": 63374
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56522
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 49916
+      },
+      {
+        "hex": "#78CAF2",
+        "pixels": 47025
+      },
+      {
+        "hex": "#76C9F3",
+        "pixels": 40842
+      },
+      {
+        "hex": "#E6FCD6",
+        "pixels": 40185
+      },
+      {
+        "hex": "#F4E7CD",
+        "pixels": 37973
+      },
+      {
+        "hex": "#73C8F2",
+        "pixels": 34526
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 236,
+        "y": 2154,
+        "width": 561,
+        "height": 114,
+        "pixelArea": 36057
+      },
+      {
+        "x": 51,
+        "y": 204,
+        "width": 344,
+        "height": 126,
+        "pixelArea": 20459
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 85,
+        "pixelArea": 51010
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "My hikes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "My hikes",
+        "bounds": {
+          "x": 20,
+          "y": 71,
+          "width": 106,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Community",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Community",
+        "bounds": {
+          "x": 125,
+          "y": 71,
+          "width": 138,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Base map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Base map",
+        "bounds": {
+          "x": 333,
+          "y": 67,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "ax:32",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 333,
+          "y": 67,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Hide",
+        "bounds": {
+          "x": 329,
+          "y": 577,
+          "width": 44,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Join",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Join",
+        "bounds": {
+          "x": 68,
+          "y": 661,
+          "width": 59,
+          "height": 36
+        }
+      },
+      {
+        "ref": "No Hikez routes here",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "No Hikez routes here",
+        "bounds": {
+          "x": 72,
+          "y": 717,
+          "width": 201,
+          "height": 40
+        }
+      },
+      {
+        "ref": "line.3.horizontal.decrease",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Filters",
+        "bounds": {
+          "x": 280,
+          "y": 717,
+          "width": 41,
+          "height": 40
+        }
+      },
+      {
+        "ref": "book.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "filters.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#CCC5B5",
+        "pixels": 1327080
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 641821
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 396550
+      },
+      {
+        "hex": "#D29A55",
+        "pixels": 345915
+      },
+      {
+        "hex": "#C2BAA6",
+        "pixels": 57771
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56625
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 33623
+      },
+      {
+        "hex": "#1B1606",
+        "pixels": 18742
+      },
+      {
+        "hex": "#A87B44",
+        "pixels": 16459
+      },
+      {
+        "hex": "#998C72",
+        "pixels": 15416
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 24,
+        "y": 1211,
+        "width": 1131,
+        "height": 1316,
+        "pixelArea": 1361093
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Sheet Grabber",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Sheet Grabber",
+        "bounds": {
+          "x": 148,
+          "y": 399,
+          "width": 97,
+          "height": 24
+        }
+      },
+      {
+        "ref": "Go Pro",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Go Pro",
+        "bounds": {
+          "x": 73,
+          "y": 556,
+          "width": 77,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Unlock filters with Hikez Pro",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Unlock filters with Hikez Pro",
+        "bounds": {
+          "x": 23,
+          "y": 625,
+          "width": 347,
+          "height": 831
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "initial.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2364143
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 197369
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 86788
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56619
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 25791
+      },
+      {
+        "hex": "#FFF5DE",
+        "pixels": 18627
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 16919
+      },
+      {
+        "hex": "#FFF9E3",
+        "pixels": 16592
+      },
+      {
+        "hex": "#D29A55",
+        "pixels": 16459
+      },
+      {
+        "hex": "#BFAF8E",
+        "pixels": 15353
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 3007235
+      }
+    ],
+    "nativeGeometry": null,
+    "nativeInteractiveBoundsPoints": [],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "map-layers.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 340509
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 79417
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56585
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 47370
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 46655
+      },
+      {
+        "hex": "#F0FFE0",
+        "pixels": 45788
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 43232
+      },
+      {
+        "hex": "#FAFFE1",
+        "pixels": 29972
+      },
+      {
+        "hex": "#FEFAED",
+        "pixels": 21020
+      },
+      {
+        "hex": "#FBF0DD",
+        "pixels": 19556
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 49,
+        "y": 2066,
+        "width": 1081,
+        "height": 205,
+        "pixelArea": 215594
+      },
+      {
+        "x": 48,
+        "y": 1452,
+        "width": 1083,
+        "height": 375,
+        "pixelArea": 399490
+      },
+      {
+        "x": 67,
+        "y": 0,
+        "width": 1111,
+        "height": 211,
+        "pixelArea": 68373
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Standard",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Standard",
+        "bounds": {
+          "x": 127,
+          "y": 77,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Satellite",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Satellite",
+        "bounds": {
+          "x": 127,
+          "y": 119,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Outdoor",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Outdoor",
+        "bounds": {
+          "x": 127,
+          "y": 161,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "IGN map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "IGN map",
+        "bounds": {
+          "x": 127,
+          "y": 203,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "IGN aerial photo",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "IGN aerial photo",
+        "bounds": {
+          "x": 127,
+          "y": 245,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "OpenStreetMap",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "OpenStreetMap",
+        "bounds": {
+          "x": 127,
+          "y": 287,
+          "width": 250,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Kartverket",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Kartverket",
+        "bounds": {
+          "x": 127,
+          "y": 329,
+          "width": 250,
+          "height": 42
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "map.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 342031
+      },
+      {
+        "hex": "#F0FFE0",
+        "pixels": 243114
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 86471
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 57743
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56675
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 56042
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 53227
+      },
+      {
+        "hex": "#E6FCD6",
+        "pixels": 36984
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 36900
+      },
+      {
+        "hex": "#FAFFE1",
+        "pixels": 31172
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 49,
+        "y": 2066,
+        "width": 1081,
+        "height": 205,
+        "pixelArea": 215594
+      },
+      {
+        "x": 48,
+        "y": 1452,
+        "width": 1083,
+        "height": 375,
+        "pixelArea": 399490
+      },
+      {
+        "x": 358,
+        "y": 204,
+        "width": 438,
+        "height": 126,
+        "pixelArea": 25792
+      },
+      {
+        "x": 67,
+        "y": 0,
+        "width": 1111,
+        "height": 210,
+        "pixelArea": 68826
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "My hikes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "My hikes",
+        "bounds": {
+          "x": 20,
+          "y": 71,
+          "width": 106,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Community",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Community",
+        "bounds": {
+          "x": 125,
+          "y": 71,
+          "width": 138,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Base map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Base map",
+        "bounds": {
+          "x": 333,
+          "y": 67,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "ax:34",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 333,
+          "y": 67,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "book.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "off-trail-settings.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2398920
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 117683
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 60966
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56285
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 37676
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 31162
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 29317
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 17353
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 16731
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 15765
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 3005300
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "BackButton",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Settings",
+        "bounds": {
+          "x": 16,
+          "y": 59,
+          "width": 44,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Physical profile, Fill this in for more accurate calories",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Physical profile, Fill this in for more accurate calories",
+        "bounds": {
+          "x": -102,
+          "y": -25,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Language",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Language",
+        "bounds": {
+          "x": 196,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:44",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 196,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Units",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Units",
+        "bounds": {
+          "x": 196,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:49",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 196,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Map orientation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map orientation",
+        "bounds": {
+          "x": 172,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:54",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 172,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Add to Health",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Add to Health",
+        "bounds": {
+          "x": -86,
+          "y": 211,
+          "width": 329,
+          "height": 31
+        }
+      },
+      {
+        "ref": "ax:60",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 182,
+          "y": 212,
+          "width": 63,
+          "height": 29
+        }
+      },
+      {
+        "ref": "Off-trail alert, When you stray from the track",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Off-trail alert, When you stray from the track",
+        "bounds": {
+          "x": -102,
+          "y": 378,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Offline maps, Navigate without signal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Offline maps, Navigate without signal",
+        "bounds": {
+          "x": -102,
+          "y": 437,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Backup and data, iCloud on",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Backup and data, iCloud on",
+        "bounds": {
+          "x": -102,
+          "y": 549,
+          "width": 361,
+          "height": 58
+        }
+      },
+      {
+        "ref": "Usage statistics",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Usage statistics",
+        "bounds": {
+          "x": -86,
+          "y": 620,
+          "width": 329,
+          "height": 30
+        }
+      },
+      {
+        "ref": "ax:82",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 182,
+          "y": 621,
+          "width": 63,
+          "height": 28
+        }
+      },
+      {
+        "ref": "Ideas and bugs, Write straight to the developer",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Ideas and bugs, Write straight to the developer",
+        "bounds": {
+          "x": -102,
+          "y": 754,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Legal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Legal",
+        "bounds": {
+          "x": -102,
+          "y": 813,
+          "width": 361,
+          "height": 55
+        }
+      },
+      {
+        "ref": "Off-trail alert",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Off-trail alert",
+        "bounds": {
+          "x": 20,
+          "y": 163,
+          "width": 357,
+          "height": 29
+        }
+      },
+      {
+        "ref": "ax:128",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 316,
+          "y": 163,
+          "width": 63,
+          "height": 29
+        }
+      },
+      {
+        "ref": "100\u00a0m",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "100\u00a0m",
+        "bounds": {
+          "x": 19,
+          "y": 270,
+          "width": 117,
+          "height": 44
+        }
+      },
+      {
+        "ref": "200\u00a0m",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "200\u00a0m",
+        "bounds": {
+          "x": 138,
+          "y": 270,
+          "width": 117,
+          "height": 44
+        }
+      },
+      {
+        "ref": "500\u00a0m",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "500\u00a0m",
+        "bounds": {
+          "x": 257,
+          "y": 270,
+          "width": 117,
+          "height": 44
+        }
+      },
+      {
+        "ref": "Alert sound",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Alert sound",
+        "bounds": {
+          "x": 18,
+          "y": 335,
+          "width": 359,
+          "height": 28
+        }
+      },
+      {
+        "ref": "ax:139",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 316,
+          "y": 335,
+          "width": 63,
+          "height": 28
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "offline.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2015392
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 485855
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56465
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 55820
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 35795
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 33295
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 27766
+      },
+      {
+        "hex": "#EADFCC",
+        "pixels": 25556
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 18093
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 17337
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 572,
+        "y": 2348,
+        "width": 325,
+        "height": 126,
+        "pixelArea": 27926
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 2488944
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "BackButton",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Settings",
+        "bounds": {
+          "x": 16,
+          "y": 59,
+          "width": 44,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Physical profile, Fill this in for more accurate calories",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Physical profile, Fill this in for more accurate calories",
+        "bounds": {
+          "x": -102,
+          "y": -25,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Language",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Language",
+        "bounds": {
+          "x": 196,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:44",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 196,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Units",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Units",
+        "bounds": {
+          "x": 196,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:49",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 196,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Map orientation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map orientation",
+        "bounds": {
+          "x": 172,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:54",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 172,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Add to Health",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Add to Health",
+        "bounds": {
+          "x": -86,
+          "y": 211,
+          "width": 329,
+          "height": 31
+        }
+      },
+      {
+        "ref": "ax:60",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 182,
+          "y": 212,
+          "width": 63,
+          "height": 29
+        }
+      },
+      {
+        "ref": "Off-trail alert, When you stray from the track",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Off-trail alert, When you stray from the track",
+        "bounds": {
+          "x": -102,
+          "y": 378,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Offline maps, Navigate without signal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Offline maps, Navigate without signal",
+        "bounds": {
+          "x": -102,
+          "y": 437,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Backup and data, iCloud on",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Backup and data, iCloud on",
+        "bounds": {
+          "x": -102,
+          "y": 549,
+          "width": 361,
+          "height": 58
+        }
+      },
+      {
+        "ref": "Usage statistics",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Usage statistics",
+        "bounds": {
+          "x": -86,
+          "y": 620,
+          "width": 329,
+          "height": 30
+        }
+      },
+      {
+        "ref": "ax:82",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 182,
+          "y": 621,
+          "width": 63,
+          "height": 28
+        }
+      },
+      {
+        "ref": "Ideas and bugs, Write straight to the developer",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Ideas and bugs, Write straight to the developer",
+        "bounds": {
+          "x": -102,
+          "y": 754,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Legal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Legal",
+        "bounds": {
+          "x": -102,
+          "y": 813,
+          "width": 361,
+          "height": 55
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "planner-search.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1534500
+      },
+      {
+        "hex": "#E2E2E4",
+        "pixels": 529089
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 429671
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 140205
+      },
+      {
+        "hex": "#000000",
+        "pixels": 75169
+      },
+      {
+        "hex": "#007BFE",
+        "pixels": 33503
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 16151
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 14270
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 12815
+      },
+      {
+        "hex": "#958057",
+        "pixels": 6934
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 177,
+        "width": 1178,
+        "height": 1543,
+        "pixelArea": 1733928
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Sheet Grabber",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Sheet Grabber",
+        "bounds": {
+          "x": 146,
+          "y": 55,
+          "width": 101,
+          "height": 24
+        }
+      },
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Close",
+        "bounds": {
+          "x": 333,
+          "y": 75,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "Search for a place",
+        "refSource": "ax-id",
+        "role": "textInput",
+        "name": "Search for a place",
+        "bounds": {
+          "x": 56,
+          "y": 148,
+          "width": 307,
+          "height": 22
+        }
+      },
+      {
+        "ref": "shift",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "shift",
+        "bounds": {
+          "x": 4,
+          "y": 683,
+          "width": 51,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Search",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "search",
+        "bounds": {
+          "x": 294,
+          "y": 737,
+          "width": 97,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Emoji",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Emoji",
+        "bounds": {
+          "x": 8,
+          "y": 783,
+          "width": 69,
+          "height": 70
+        }
+      },
+      {
+        "ref": "dictation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Dictate",
+        "bounds": {
+          "x": 316,
+          "y": 783,
+          "width": 69,
+          "height": 70
+        }
+      },
+      {
+        "ref": "dictation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Dictate",
+        "bounds": {
+          "x": 316,
+          "y": 783,
+          "width": 69,
+          "height": 70
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "planner.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 151353
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 103486
+      },
+      {
+        "hex": "#F5E8CE",
+        "pixels": 81063
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 69781
+      },
+      {
+        "hex": "#FBF0DD",
+        "pixels": 62708
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56717
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 56623
+      },
+      {
+        "hex": "#FCF1DE",
+        "pixels": 46404
+      },
+      {
+        "hex": "#F4E7CD",
+        "pixels": 46191
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 33916
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 36,
+        "y": 1666,
+        "width": 1107,
+        "height": 764,
+        "pixelArea": 838351
+      },
+      {
+        "x": 828,
+        "y": 1498,
+        "width": 315,
+        "height": 144,
+        "pixelArea": 39866
+      },
+      {
+        "x": 216,
+        "y": 201,
+        "width": 723,
+        "height": 144,
+        "pixelArea": 98332
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Close",
+        "bounds": {
+          "x": 16,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "Search for a place",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Search for a place",
+        "bounds": {
+          "x": 72,
+          "y": 67,
+          "width": 241,
+          "height": 48
+        }
+      },
+      {
+        "ref": "square.2.layers.3d",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map and places",
+        "bounds": {
+          "x": 329,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "scope",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Crosshair",
+        "bounds": {
+          "x": 329,
+          "y": 123,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "location",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "My location",
+        "bounds": {
+          "x": 329,
+          "y": 179,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "Map credits",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map credits",
+        "bounds": {
+          "x": 12,
+          "y": 512,
+          "width": 125,
+          "height": 23
+        }
+      },
+      {
+        "ref": "Start",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 28,
+          "y": 606,
+          "width": 337,
+          "height": 52
+        }
+      },
+      {
+        "ref": "Start, Address or point on the map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start, Address or point on the map",
+        "bounds": {
+          "x": 28,
+          "y": 606,
+          "width": 337,
+          "height": 52
+        }
+      },
+      {
+        "ref": "Finish",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Finish",
+        "bounds": {
+          "x": 28,
+          "y": 666,
+          "width": 337,
+          "height": 52
+        }
+      },
+      {
+        "ref": "Finish, Address or point on the map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Finish, Address or point on the map",
+        "bounds": {
+          "x": 28,
+          "y": 666,
+          "width": 337,
+          "height": 52
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "profile.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1354887
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 699381
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 535283
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56587
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 53062
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 39461
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 19757
+      },
+      {
+        "hex": "#EFDCBA",
+        "pixels": 11519
+      },
+      {
+        "hex": "#F2E6CE",
+        "pixels": 11101
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 10800
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 2733970
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "gearshape",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Settings",
+        "bounds": {
+          "x": 333,
+          "y": 63,
+          "width": 40,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Change profile photo",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Change profile photo",
+        "bounds": {
+          "x": 16,
+          "y": 173,
+          "width": 73,
+          "height": 73
+        }
+      },
+      {
+        "ref": "Jayan",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Jayan",
+        "bounds": {
+          "x": 104,
+          "y": 182,
+          "width": 89,
+          "height": 33
+        }
+      },
+      {
+        "ref": "Join",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Join",
+        "bounds": {
+          "x": 68,
+          "y": 360,
+          "width": 59,
+          "height": 37
+        }
+      },
+      {
+        "ref": "Statistics period",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Statistics period",
+        "bounds": {
+          "x": 16,
+          "y": 440,
+          "width": 92,
+          "height": 37
+        }
+      },
+      {
+        "ref": "ax:41",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 16,
+          "y": 440,
+          "width": 92,
+          "height": 37
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "record-collapsed.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#F7F7EF",
+        "pixels": 1006005
+      },
+      {
+        "hex": "#FFF2D7",
+        "pixels": 492058
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 310818
+      },
+      {
+        "hex": "#F4E9D6",
+        "pixels": 219626
+      },
+      {
+        "hex": "#F0F0EE",
+        "pixels": 136913
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 72253
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56646
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 44483
+      },
+      {
+        "hex": "#F6F6EE",
+        "pixels": 34499
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 31308
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 48,
+        "y": 1814,
+        "width": 1083,
+        "height": 154,
+        "pixelArea": 160708
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Close",
+        "bounds": {
+          "x": 16,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "Base map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Base map",
+        "bounds": {
+          "x": 329,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "ax:21",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 329,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "00:00, 0, m, 0, m\u00a0D+, 28.8, km/h",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "00:00, 0, m, 0, m\u00a0D+, 28.8, km/h",
+        "bounds": {
+          "x": 16,
+          "y": 604,
+          "width": 361,
+          "height": 52
+        }
+      },
+      {
+        "ref": "Start recording",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start recording",
+        "bounds": {
+          "x": 158,
+          "y": 694,
+          "width": 77,
+          "height": 76
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "record-ready.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#F7F7EF",
+        "pixels": 927345
+      },
+      {
+        "hex": "#FFFFFF",
+        "pixels": 339612
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 216134
+      },
+      {
+        "hex": "#F0F0EE",
+        "pixels": 186175
+      },
+      {
+        "hex": "#EBF2E0",
+        "pixels": 150170
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 89129
+      },
+      {
+        "hex": "#E7F0DD",
+        "pixels": 83491
+      },
+      {
+        "hex": "#FEF3E0",
+        "pixels": 59262
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56646
+      },
+      {
+        "hex": "#FDF2DF",
+        "pixels": 47536
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 48,
+        "y": 1438,
+        "width": 1083,
+        "height": 530,
+        "pixelArea": 567290
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "xmark",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Close",
+        "bounds": {
+          "x": 16,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "Base map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Base map",
+        "bounds": {
+          "x": 329,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "ax:21",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 329,
+          "y": 67,
+          "width": 48,
+          "height": 48
+        }
+      },
+      {
+        "ref": "Collapse stats",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Collapse stats",
+        "bounds": {
+          "x": 16,
+          "y": 479,
+          "width": 361,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Start recording",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start recording",
+        "bounds": {
+          "x": 158,
+          "y": 694,
+          "width": 77,
+          "height": 76
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "routes.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 2436556
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 187168
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 71975
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56611
+      },
+      {
+        "hex": "#FEF4DD",
+        "pixels": 22081
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 19328
+      },
+      {
+        "hex": "#FFF5DE",
+        "pixels": 16539
+      },
+      {
+        "hex": "#BFAF8E",
+        "pixels": 14148
+      },
+      {
+        "hex": "#FFF9E3",
+        "pixels": 13347
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 13133
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 3007235
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Sort",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Sort",
+        "bounds": {
+          "x": 300,
+          "y": 63,
+          "width": 34,
+          "height": 36
+        }
+      },
+      {
+        "ref": "ax:18",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 300,
+          "y": 63,
+          "width": 34,
+          "height": 36
+        }
+      },
+      {
+        "ref": "plus",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Import a GPX track",
+        "bounds": {
+          "x": 345,
+          "y": 63,
+          "width": 28,
+          "height": 36
+        }
+      },
+      {
+        "ref": "Import a GPX track",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Import a GPX track",
+        "bounds": {
+          "x": 16,
+          "y": 505,
+          "width": 361,
+          "height": 53
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "settings-lower.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#F6E9CF",
+        "pixels": 1109238
+      },
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1052698
+      },
+      {
+        "hex": "#FFF0D5",
+        "pixels": 75136
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 66081
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56285
+      },
+      {
+        "hex": "#FEF1D6",
+        "pixels": 53688
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 45230
+      },
+      {
+        "hex": "#FFF1D6",
+        "pixels": 42783
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 35040
+      },
+      {
+        "hex": "#56632E",
+        "pixels": 24801
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 339,
+        "width": 1178,
+        "height": 2217,
+        "pixelArea": 1838896
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "BackButton",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "My profile",
+        "bounds": {
+          "x": 16,
+          "y": 59,
+          "width": 44,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Physical profile, Fill this in for more accurate calories",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Physical profile, Fill this in for more accurate calories",
+        "bounds": {
+          "x": 16,
+          "y": -25,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Language",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Language",
+        "bounds": {
+          "x": 314,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:41",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 314,
+          "y": 39,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Units",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Units",
+        "bounds": {
+          "x": 314,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:46",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 314,
+          "y": 94,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Map orientation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map orientation",
+        "bounds": {
+          "x": 290,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:51",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 290,
+          "y": 149,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Add to Health",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Add to Health",
+        "bounds": {
+          "x": 32,
+          "y": 211,
+          "width": 329,
+          "height": 31
+        }
+      },
+      {
+        "ref": "ax:57",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 300,
+          "y": 212,
+          "width": 63,
+          "height": 29
+        }
+      },
+      {
+        "ref": "Off-trail alert, When you stray from the track",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Off-trail alert, When you stray from the track",
+        "bounds": {
+          "x": 16,
+          "y": 378,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Offline maps, Navigate without signal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Offline maps, Navigate without signal",
+        "bounds": {
+          "x": 16,
+          "y": 437,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Backup and data, iCloud on",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Backup and data, iCloud on",
+        "bounds": {
+          "x": 16,
+          "y": 549,
+          "width": 361,
+          "height": 58
+        }
+      },
+      {
+        "ref": "Usage statistics",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Usage statistics",
+        "bounds": {
+          "x": 32,
+          "y": 620,
+          "width": 329,
+          "height": 30
+        }
+      },
+      {
+        "ref": "ax:79",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 300,
+          "y": 621,
+          "width": 63,
+          "height": 28
+        }
+      },
+      {
+        "ref": "Ideas and bugs, Write straight to the developer",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Ideas and bugs, Write straight to the developer",
+        "bounds": {
+          "x": 16,
+          "y": 754,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Legal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Legal",
+        "bounds": {
+          "x": 16,
+          "y": 813,
+          "width": 361,
+          "height": 55
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "settings.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1251171
+      },
+      {
+        "hex": "#F6E9CF",
+        "pixels": 1049012
+      },
+      {
+        "hex": "#F9E8CE",
+        "pixels": 162868
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56528
+      },
+      {
+        "hex": "#FFF0D3",
+        "pixels": 50689
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 37745
+      },
+      {
+        "hex": "#56632E",
+        "pixels": 33307
+      },
+      {
+        "hex": "#695A3B",
+        "pixels": 32595
+      },
+      {
+        "hex": "#E0CCA7",
+        "pixels": 31418
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 17247
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 2741284
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "BackButton",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "My profile",
+        "bounds": {
+          "x": 16,
+          "y": 59,
+          "width": 44,
+          "height": 44
+        }
+      },
+      {
+        "ref": "Jayan",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Jayan",
+        "bounds": {
+          "x": -14,
+          "y": 182,
+          "width": 89,
+          "height": 33
+        }
+      },
+      {
+        "ref": "Join",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Join",
+        "bounds": {
+          "x": -50,
+          "y": 360,
+          "width": 59,
+          "height": 37
+        }
+      },
+      {
+        "ref": "Join the community, Share your hikes, follow your friends",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Join the community, Share your hikes, follow your friends",
+        "bounds": {
+          "x": 16,
+          "y": 173,
+          "width": 361,
+          "height": 84
+        }
+      },
+      {
+        "ref": "Upgrade to Hikez Pro, All of Hikez, no limits",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Upgrade to Hikez Pro, All of Hikez, no limits",
+        "bounds": {
+          "x": 16,
+          "y": 269,
+          "width": 361,
+          "height": 60
+        }
+      },
+      {
+        "ref": "Physical profile, Fill this in for more accurate calories",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Physical profile, Fill this in for more accurate calories",
+        "bounds": {
+          "x": 16,
+          "y": 382,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Language",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Language",
+        "bounds": {
+          "x": 314,
+          "y": 446,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:119",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 314,
+          "y": 446,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Units",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Units",
+        "bounds": {
+          "x": 314,
+          "y": 501,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:124",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 314,
+          "y": 501,
+          "width": 47,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Map orientation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map orientation",
+        "bounds": {
+          "x": 290,
+          "y": 556,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "ax:129",
+        "refSource": "synthetic",
+        "role": "button",
+        "bounds": {
+          "x": 290,
+          "y": 556,
+          "width": 71,
+          "height": 45
+        }
+      },
+      {
+        "ref": "Add to Health",
+        "refSource": "ax-id",
+        "role": "switch",
+        "name": "Add to Health",
+        "bounds": {
+          "x": 32,
+          "y": 618,
+          "width": 329,
+          "height": 31
+        }
+      },
+      {
+        "ref": "ax:135",
+        "refSource": "synthetic",
+        "role": "switch",
+        "bounds": {
+          "x": 300,
+          "y": 619,
+          "width": 63,
+          "height": 29
+        }
+      },
+      {
+        "ref": "Off-trail alert, When you stray from the track",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Off-trail alert, When you stray from the track",
+        "bounds": {
+          "x": 16,
+          "y": 785,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Offline maps, Navigate without signal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Offline maps, Navigate without signal",
+        "bounds": {
+          "x": 16,
+          "y": 844,
+          "width": 361,
+          "height": 59
+        }
+      },
+      {
+        "ref": "Journal",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "sort.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1704058
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 188287
+      },
+      {
+        "hex": "#FFF9E3",
+        "pixels": 163182
+      },
+      {
+        "hex": "#FEFAE4",
+        "pixels": 153247
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 73517
+      },
+      {
+        "hex": "#FEF8E0",
+        "pixels": 61367
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56675
+      },
+      {
+        "hex": "#FFF4E1",
+        "pixels": 52380
+      },
+      {
+        "hex": "#FFF5DE",
+        "pixels": 34268
+      },
+      {
+        "hex": "#FFF9E1",
+        "pixels": 33177
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 311,
+        "y": 837,
+        "width": 591,
+        "height": 208,
+        "pixelArea": 33526
+      },
+      {
+        "x": 243,
+        "y": 608,
+        "width": 766,
+        "height": 488,
+        "pixelArea": 55604
+      },
+      {
+        "x": 383,
+        "y": 189,
+        "width": 750,
+        "height": 665,
+        "pixelArea": 86233
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 2157296
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Newest first",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Newest first",
+        "bounds": {
+          "x": 127,
+          "y": 69,
+          "width": 251,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Oldest first",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Oldest first",
+        "bounds": {
+          "x": 127,
+          "y": 111,
+          "width": 251,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Highest rated",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Highest rated",
+        "bounds": {
+          "x": 127,
+          "y": 153,
+          "width": 251,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Longest",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Longest",
+        "bounds": {
+          "x": 127,
+          "y": 195,
+          "width": 251,
+          "height": 42
+        }
+      },
+      {
+        "ref": "Most elevation",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Most elevation",
+        "bounds": {
+          "x": 127,
+          "y": 237,
+          "width": 251,
+          "height": 42
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  },
+  {
+    "file": "start.png",
+    "pixels": {
+      "width": 1178,
+      "height": 2556
+    },
+    "dominantColors": [
+      {
+        "hex": "#FFF5E2",
+        "pixels": 1392134
+      },
+      {
+        "hex": "#EADAB9",
+        "pixels": 417616
+      },
+      {
+        "hex": "#231B07",
+        "pixels": 295195
+      },
+      {
+        "hex": "#56632E",
+        "pixels": 265052
+      },
+      {
+        "hex": "#FFF7E2",
+        "pixels": 66154
+      },
+      {
+        "hex": "#000000",
+        "pixels": 56646
+      },
+      {
+        "hex": "#E9D9B8",
+        "pixels": 39670
+      },
+      {
+        "hex": "#EBDBB8",
+        "pixels": 22567
+      },
+      {
+        "hex": "#EBDBBA",
+        "pixels": 22527
+      },
+      {
+        "hex": "#EEE4C9",
+        "pixels": 20352
+      }
+    ],
+    "creamRegionsPixels": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1178,
+        "height": 2556,
+        "pixelArea": 3007235
+      }
+    ],
+    "nativeGeometry": {
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "reportedPixelRatio": 3
+    },
+    "nativeInteractiveBoundsPoints": [
+      {
+        "ref": "Just walk, You walk, the app records your route.",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Just walk, You walk, the app records your route.",
+        "bounds": {
+          "x": 16,
+          "y": 173,
+          "width": 175,
+          "height": 219
+        }
+      },
+      {
+        "ref": "Follow a route, A GPX guides you and warns you off the trail.",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Follow a route, A GPX guides you and warns you off the trail.",
+        "bounds": {
+          "x": 202,
+          "y": 173,
+          "width": 176,
+          "height": 219
+        }
+      },
+      {
+        "ref": "Plan a route, Drop your points, the app draws along the trails.",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Plan a route, Drop your points, the app draws along the trails.",
+        "bounds": {
+          "x": 16,
+          "y": 403,
+          "width": 175,
+          "height": 219
+        }
+      },
+      {
+        "ref": "Import a hike, A hike already done, from a GPX file.",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Import a hike, A hike already done, from a GPX file.",
+        "bounds": {
+          "x": 202,
+          "y": 403,
+          "width": 176,
+          "height": 219
+        }
+      },
+      {
+        "ref": "book.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Journal",
+        "bounds": {
+          "x": 25,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Map",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Map",
+        "bounds": {
+          "x": 89,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "plus.circle.fill",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Start",
+        "bounds": {
+          "x": 154,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Routes",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Routes",
+        "bounds": {
+          "x": 218,
+          "y": 773,
+          "width": 86,
+          "height": 54
+        }
+      },
+      {
+        "ref": "Profile",
+        "refSource": "ax-id",
+        "role": "button",
+        "name": "Profile",
+        "bounds": {
+          "x": 283,
+          "y": 773,
+          "width": 85,
+          "height": 54
+        }
+      }
+    ],
+    "limitations": "Pixel segmentation groups connected colors, not semantic components. AX and PNG were captured sequentially; transitional AX nodes can differ from settled screenshots."
+  }
+]

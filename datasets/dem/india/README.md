@@ -58,3 +58,7 @@ curl 'https://api.opentopodata.org/v1/srtm30m?locations=30.3753,79.9700%7C10.169
 ```
 
 This example returns sampled grid elevations, not surveyed summit heights. Free public API limits may change; check the provider before increasing traffic.
+
+## Validation snapshot
+
+The [13 December 2026 raster report](raster-validation.json) covers 178 of 772 expected tiles. None of those 178 checks failed. The [download report](download-report.json) records file checks separately. Full raster validation remains unconfirmed.

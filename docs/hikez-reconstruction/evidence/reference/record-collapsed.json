@@ -1,0 +1,362 @@
+{
+  "tree": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:21",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 329,
+            "y": 67,
+            "width": 48,
+            "height": 48
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "map",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Show Map",
+              "bounds": {
+                "x": 344,
+                "y": 82,
+                "width": 18,
+                "height": 17
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "00:00, 0, m, 0, m D+, 28.8, km/h",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "00:00, 0, m, 0, m D+, 28.8, km/h",
+      "bounds": {
+        "x": 16,
+        "y": 604,
+        "width": 361,
+        "height": 52
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "00:00",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "00:00",
+          "value": "00:00",
+          "bounds": {
+            "x": 31,
+            "y": 616,
+            "width": 62,
+            "height": 29
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "0",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "0",
+          "value": "0",
+          "bounds": {
+            "x": 178,
+            "y": 620,
+            "width": 11,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "m",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "m",
+          "value": "m",
+          "bounds": {
+            "x": 190,
+            "y": 624,
+            "width": 12,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "0",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "0",
+          "value": "0",
+          "bounds": {
+            "x": 213,
+            "y": 620,
+            "width": 11,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "m D+",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "m D+",
+          "value": "m D+",
+          "bounds": {
+            "x": 225,
+            "y": 624,
+            "width": 32,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "28.8",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "28.8",
+          "value": "28.8",
+          "bounds": {
+            "x": 268,
+            "y": 620,
+            "width": 36,
+            "height": 21
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "km/h",
+          "refSource": "ax-id",
+          "role": "text",
+          "name": "km/h",
+          "value": "km/h",
+          "bounds": {
+            "x": 305,
+            "y": 624,
+            "width": 31,
+            "height": 16
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        },
+        {
+          "ref": "chevron.up",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Go Up",
+          "bounds": {
+            "x": 348,
+            "y": 627,
+            "width": 12,
+            "height": 7
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Start recording",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start recording",
+      "bounds": {
+        "x": 158,
+        "y": 694,
+        "width": 77,
+        "height": 76
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Start",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Start",
+      "value": "Start",
+      "bounds": {
+        "x": 165,
+        "y": 778,
+        "width": 63,
+        "height": 24
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "xmark",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Close",
+      "bounds": {
+        "x": 16,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "Base map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Base map",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "ax:21",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 329,
+        "y": 67,
+        "width": 48,
+        "height": 48
+      }
+    },
+    {
+      "ref": "00:00, 0, m, 0, m D+, 28.8, km/h",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "00:00, 0, m, 0, m D+, 28.8, km/h",
+      "bounds": {
+        "x": 16,
+        "y": 604,
+        "width": 361,
+        "height": 52
+      }
+    },
+    {
+      "ref": "Start recording",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start recording",
+      "bounds": {
+        "x": 158,
+        "y": 694,
+        "width": 77,
+        "height": 76
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:35:55.722Z",
+    "capture": {
+      "id": "snapshot-12ea1abd-0287-49b9-b0bd-7bf63492fcf3",
+      "sequence": 15
+    }
+  },
+  "durationMs": 2285
+}

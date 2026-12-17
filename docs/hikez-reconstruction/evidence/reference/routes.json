@@ -1,0 +1,502 @@
+{
+  "tree": [
+    {
+      "ref": "Sort",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sort",
+      "bounds": {
+        "x": 300,
+        "y": 63,
+        "width": 34,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "ax:18",
+          "refSource": "synthetic",
+          "role": "button",
+          "bounds": {
+            "x": 300,
+            "y": 63,
+            "width": 34,
+            "height": 36
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": [
+            {
+              "ref": "arrow.up.arrow.down",
+              "refSource": "ax-id",
+              "role": "image",
+              "name": "Sort",
+              "bounds": {
+                "x": 304,
+                "y": 71,
+                "width": 25,
+                "height": 21
+              },
+              "state": {
+                "onScreen": true,
+                "enabled": true,
+                "focused": false
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "plus",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX track",
+      "bounds": {
+        "x": 345,
+        "y": 63,
+        "width": 28,
+        "height": 36
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "My library",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "My library",
+      "value": "My library",
+      "bounds": {
+        "x": 16,
+        "y": 115,
+        "width": 167,
+        "height": 43
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Your library is empty",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Your library is empty",
+      "value": "Your library is empty",
+      "bounds": {
+        "x": 16,
+        "y": 397,
+        "width": 255,
+        "height": 33
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Import GPX routes from your files or another hiking app to find them here.",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": "Import GPX routes from your files or another hiking app to find them here.",
+      "value": "Import GPX routes from your files or another hiking app to find them here.",
+      "bounds": {
+        "x": 16,
+        "y": 437,
+        "width": 347,
+        "height": 45
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Import a GPX track",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX track",
+      "bounds": {
+        "x": 16,
+        "y": 505,
+        "width": 361,
+        "height": 53
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "square.and.arrow.down",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Download",
+          "bounds": {
+            "x": 110,
+            "y": 521,
+            "width": 16,
+            "height": 20
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": ".gpx files",
+      "refSource": "ax-id",
+      "role": "text",
+      "name": ".gpx files",
+      "value": ".gpx files",
+      "bounds": {
+        "x": 16,
+        "y": 565,
+        "width": 53,
+        "height": 16
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": []
+    },
+    {
+      "ref": "Journal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "book",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "bookmark",
+          "bounds": {
+            "x": 51,
+            "y": 780,
+            "width": 32,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "map",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "show map",
+          "bounds": {
+            "x": 116,
+            "y": 779,
+            "width": 31,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "plus.circle.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "add",
+          "bounds": {
+            "x": 182,
+            "y": 779,
+            "width": 29,
+            "height": 28
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "value": "1",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "folder.fill",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "move",
+          "bounds": {
+            "x": 245,
+            "y": 780,
+            "width": 33,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      },
+      "state": {
+        "onScreen": true,
+        "enabled": true,
+        "focused": false
+      },
+      "children": [
+        {
+          "ref": "person",
+          "refSource": "ax-id",
+          "role": "image",
+          "name": "Person silhouette",
+          "bounds": {
+            "x": 312,
+            "y": 780,
+            "width": 27,
+            "height": 26
+          },
+          "state": {
+            "onScreen": true,
+            "enabled": true,
+            "focused": false
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "tappable": [
+    {
+      "ref": "Sort",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Sort",
+      "bounds": {
+        "x": 300,
+        "y": 63,
+        "width": 34,
+        "height": 36
+      }
+    },
+    {
+      "ref": "ax:18",
+      "refSource": "synthetic",
+      "role": "button",
+      "bounds": {
+        "x": 300,
+        "y": 63,
+        "width": 34,
+        "height": 36
+      }
+    },
+    {
+      "ref": "plus",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX track",
+      "bounds": {
+        "x": 345,
+        "y": 63,
+        "width": 28,
+        "height": 36
+      }
+    },
+    {
+      "ref": "Import a GPX track",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Import a GPX track",
+      "bounds": {
+        "x": 16,
+        "y": 505,
+        "width": 361,
+        "height": 53
+      }
+    },
+    {
+      "ref": "Journal",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Journal",
+      "bounds": {
+        "x": 25,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Map",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Map",
+      "bounds": {
+        "x": 89,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "plus.circle.fill",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Start",
+      "bounds": {
+        "x": 154,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Routes",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Routes",
+      "bounds": {
+        "x": 218,
+        "y": 773,
+        "width": 86,
+        "height": 54
+      }
+    },
+    {
+      "ref": "Profile",
+      "refSource": "ax-id",
+      "role": "button",
+      "name": "Profile",
+      "bounds": {
+        "x": 283,
+        "y": 773,
+        "width": 85,
+        "height": 54
+      }
+    }
+  ],
+  "testIdCoverage": 0,
+  "testIdCollisions": 0,
+  "meta": {
+    "screenWidth": 393,
+    "screenHeight": 852,
+    "pixelRatio": 3,
+    "target": "device",
+    "detailLevel": "reduced",
+    "detailRemediation": "The foreground app is outside this React Native project, so Ceraph returned native accessibility detail only.",
+    "geometryAvailable": true,
+    "snapshotAt": "2026-12-13T08:36:51.785Z",
+    "capture": {
+      "id": "snapshot-083cf4f4-8027-4ce7-93bb-14e9bdf4d106",
+      "sequence": 21
+    }
+  },
+  "durationMs": 923
+}
