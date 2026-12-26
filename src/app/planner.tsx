@@ -1,3 +1,4 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useEffect, useRef, useState } from "react";
 import {
   Alert,
@@ -14,6 +15,8 @@ import * as Location from "expo-location";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { TrailMap, MapHandle } from "../components/TrailMap";
 import { Button, Press, RoundButton, T } from "../components/UI";
+import { PlannerWeather } from "../components/PlannerWeather";
+import { IndiaFinder } from "../components/IndiaFinder";
 import { useTrail } from "../state/TrailStore";
 import { Hike, TrackPoint } from "../model/hike";
 import { beginRecording, recoverRecording } from "../services/recording";
@@ -84,6 +87,16 @@ export default function Planner() {
     collapsed,
     onCollapseChange: setCollapsed,
   });
+  useEffect(() => {
+    if (points.length !== 2) return;
+    const timer = setTimeout(() => {
+      const path = choice?.route.routeCoordinates.map(
+        ([latitude, longitude]) => ({ latitude, longitude }),
+      );
+      map.current?.fit(path ?? points);
+    }, 380);
+    return () => clearTimeout(timer);
+  }, [points, choice, panelHeight]);
   function change() {
     setDataSummary("");
     setStatus("Ready to calculate with these options.");
@@ -131,7 +144,11 @@ export default function Planner() {
         ),
       );
     } catch (e) {
-      setStatus(e instanceof Error ? e.message : "Route calculation failed.");
+      const reason =
+        e instanceof Error ? e.message : "Route calculation failed.";
+      setStatus(reason);
+      if (collapsed && !controller.signal.aborted)
+        Alert.alert("Could not calculate path", reason);
     } finally {
       setBusy(false);
     }
@@ -306,7 +323,7 @@ export default function Planner() {
           position: "absolute",
           top: insets.top + 8,
           left: 16,
-          right: 16,
+          right: __DEV__ ? 76 : 16,
           flexDirection: "row",
           justifyContent: "space-between",
         }}
@@ -316,7 +333,7 @@ export default function Planner() {
           label="Close planner"
           onPress={() => {
             calculation.current?.abort();
-            router.back();
+            closeScreen("/map");
           }}
         />
         <RoundButton
@@ -470,6 +487,19 @@ export default function Planner() {
                   }}
                 />
               </View>
+              <IndiaFinder
+                points={points}
+                query={query}
+                disabled={busy}
+                onPick={(point) => {
+                  change();
+                  setPlaces([]);
+                  setQuery("");
+                  const next = points.length ? [points[0], point] : [point];
+                  setPoints(next);
+                  if (next.length === 1) map.current?.center(point);
+                }}
+              />
               {places.map((place) => (
                 <Press
                   key={place.id}
@@ -486,6 +516,14 @@ export default function Planner() {
                   </T>
                 </Press>
               ))}
+              {!!points.length && (
+                <PlannerWeather
+                  key={points
+                    .map((p) => p.latitude + "," + p.longitude)
+                    .join("/")}
+                  points={points}
+                />
+              )}
               {options(["offTrail", "trail", "road"] as const, kind, setKind)}
               {options(
                 ["standard", "satellite", "hybrid"] as const,

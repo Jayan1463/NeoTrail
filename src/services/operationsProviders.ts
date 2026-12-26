@@ -6,6 +6,19 @@ import type {
   TrailClosure,
   RangerWarning,
 } from "../features/safety-operations/operations";
+export function weatherLabel(code: number) {
+  if (code === 0) return "Clear";
+  if ([1, 2, 3].includes(code))
+    return ["", "Mostly clear", "Partly cloudy", "Overcast"][code];
+  if ([45, 48].includes(code)) return "Fog";
+  if ([51, 53, 55].includes(code)) return "Drizzle";
+  if ([56, 57, 66, 67].includes(code)) return "Freezing precipitation";
+  if ([61, 63, 65, 80, 81, 82].includes(code)) return "Rain";
+  if ([71, 73, 75, 77, 85, 86].includes(code)) return "Snow";
+  if ([95, 96, 99].includes(code)) return "Thunderstorm";
+  return "Unknown conditions";
+}
+
 const KEY = "neotrail.operations-feeds.v1";
 export interface RegionalFeeds {
   trailClosures?: SourceRecord<TrailClosure[]>;
@@ -47,7 +60,7 @@ export const operationsProviders: OperationsProviders = {
           return null;
         return {
           value: {
-            summary: `Weather model · WMO code ${current.weather_code}`,
+            summary: weatherLabel(current.weather_code),
             temperatureC: current.temperature_2m,
             windKph: current.wind_speed_10m,
           },

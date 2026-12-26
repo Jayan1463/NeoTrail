@@ -1,6 +1,6 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
-import { router } from "expo-router";
 import * as Location from "expo-location";
 import * as DocumentPicker from "expo-document-picker";
 import { File } from "expo-file-system";
@@ -61,7 +61,7 @@ export default function Operations() {
         <RoundButton
           name="close"
           label="Close control centre"
-          onPress={() => router.back()}
+          onPress={() => closeScreen("/map")}
         />
       }
     >

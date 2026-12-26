@@ -1,3 +1,4 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useState } from "react";
 import { View } from "react-native";
 import { router } from "expo-router";
@@ -71,7 +72,7 @@ export default function Explore() {
         <RoundButton
           name="close"
           label="Close nearby trails"
-          onPress={() => router.back()}
+          onPress={() => closeScreen("/map")}
         />
       }
     >

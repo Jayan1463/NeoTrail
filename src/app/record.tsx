@@ -1,3 +1,4 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Alert,
@@ -57,23 +58,56 @@ export default function Record() {
   const [rerouted, setRerouted] = useState<RealRouteResult>();
   const activeRoute = rerouted ?? savedNavigation;
   const [navigation, setNavigation] = useState<NavigationSessionState>();
-  useEffect(() => {
-    void Promise.resolve().then(() =>
-      setNavigation(
-        activeRoute ? initializeNavigationSession(activeRoute) : undefined,
-      ),
+  const [guidanceRoute, setGuidanceRoute] = useState<RealRouteResult>();
+  if (guidanceRoute !== activeRoute) {
+    setGuidanceRoute(activeRoute);
+    setNavigation(
+      activeRoute ? initializeNavigationSession(activeRoute) : undefined,
     );
-  }, [activeRoute]);
-  const navigationRoute = useRef(activeRoute);
-  useEffect(() => {
-    navigationRoute.current = activeRoute;
-  }, [activeRoute]);
+  }
   const [track, setTrack] = useState(emptyTrack),
     [now, setNow] = useState(() => Date.now()),
     [collapsed, setCollapsed] = useState(false),
     [busy, setBusy] = useState(false),
     [message, setMessage] = useState("Start to record your hike."),
     [located, setLocated] = useState(false);
+  const [fix, setFix] = useState<Hike["points"][number]>();
+  const [following, setFollowing] = useState(!params.session && !params.route);
+  const routePoints = useMemo(
+    () =>
+      activeRoute
+        ? activeRoute.routeCoordinates.map(([latitude, longitude]) => ({
+            latitude,
+            longitude,
+          }))
+        : (planned?.points ?? []),
+    [activeRoute, planned],
+  );
+  const endpoints =
+    routePoints.length > 1 ? [routePoints[0], routePoints.at(-1)!] : [];
+  const fresh = !!fix?.timestamp && Math.abs(now - fix.timestamp) < 30000;
+  const lastSample = useRef<number | undefined>(undefined);
+  useEffect(() => {
+    if (
+      !activeRoute ||
+      !fresh ||
+      !fix ||
+      track.phase !== "recording" ||
+      lastSample.current === fix.timestamp
+    )
+      return;
+    lastSample.current = fix.timestamp;
+    setNavigation((previous) =>
+      processLocationUpdate(
+        previous ?? initializeNavigationSession(activeRoute),
+        fix,
+        activeRoute,
+        undefined,
+        undefined,
+        fix.accuracyMeters,
+      ),
+    );
+  }, [fix, fresh, activeRoute, track.phase]);
   const autoMinimized = useRef(false);
   useEffect(() => {
     if (track.phase !== "recording" || autoMinimized.current) return;
@@ -83,18 +117,25 @@ export default function Record() {
     }, 650);
     return () => clearTimeout(timer);
   }, [track.phase]);
-  const panelHeight = Math.min(contentHeight, screenHeight * 0.72);
+  const maxHeight = screenHeight * (activeRoute ? 0.55 : 0.72);
+  const panelHeight = Math.min(contentHeight, maxHeight);
   const panel = useDraggablePanel({
     height: panelHeight,
     minHeight: compactHeight,
-    maxHeight: screenHeight * 0.72,
+    maxHeight,
     collapsed,
     onCollapseChange: setCollapsed,
   });
   const map = useRef<MapHandle>(null),
-    centered = useRef(false),
-    lastCenteredPoint = useRef<number | undefined>(undefined),
     background = useRef(false);
+  useEffect(() => {
+    if (following && fresh && fix) map.current?.center(fix);
+  }, [following, fresh, fix]);
+  useEffect(() => {
+    if (following || routePoints.length < 2) return;
+    const timer = setTimeout(() => map.current?.fit(routePoints), 380);
+    return () => clearTimeout(timer);
+  }, [routePoints, following, panelHeight]);
   useEffect(() => {
     let mounted = true;
     void Promise.all([recoverRecording(), readActivePath()])
@@ -106,7 +147,9 @@ export default function Record() {
             (path.id === params.session || value.phase !== "idle")
           )
             setSessionPath(path);
-          setLocated(value.phase === "recording");
+          setLocated(value.phase !== "idle");
+          if (path && !params.route && value.phase !== "idle")
+            setFollowing(false);
           void hasBackgroundRecording().then((enabled) => {
             background.current = enabled;
           });
@@ -126,37 +169,13 @@ export default function Record() {
         .then((value) => {
           if (!mounted) return;
           setTrack(value);
-          const lastPoint = value.points.at(-1),
-            route = navigationRoute.current;
-          if (lastPoint && value.phase === "recording") {
-            if (
-              !centered.current ||
-              (params.session &&
-                lastPoint.timestamp !== lastCenteredPoint.current)
-            ) {
-              lastCenteredPoint.current = lastPoint.timestamp;
-              centered.current = true;
-              map.current?.center(lastPoint);
-            }
-            if (route)
-              setNavigation((previous) =>
-                processLocationUpdate(
-                  previous ?? initializeNavigationSession(route),
-                  lastPoint,
-                  route,
-                  undefined,
-                  undefined,
-                  lastPoint.accuracyMeters,
-                ),
-              );
-          }
         })
         .catch((e) => {
           if (mounted) setMessage(String(e));
         });
     }, 1000);
     const listener = AppState.addEventListener("change", (value) => {
-      if (value !== "active" && !background.current)
+      if (value === "background" && !background.current)
         void pauseRecording().catch(() => {});
     });
     return () => {
@@ -166,11 +185,12 @@ export default function Record() {
     };
   }, [params.route, params.session]);
   function close() {
-    if (track.phase === "idle") router.back();
+    if (busy) return;
+    if (track.phase === "idle") closeScreen("/map");
     else
       Alert.alert(
         "Leave this recording?",
-        "Save your hike or keep recording.",
+        "Use Finish hike to save your track. Discarding removes this recording.",
         [
           { text: "Keep recording", style: "cancel" },
           {
@@ -180,7 +200,7 @@ export default function Record() {
               void discardRecording()
                 .then(() => clearActivePath())
                 .then(() => tripSafetyMonitor.stop())
-                .then(() => router.back())
+                .then(() => closeScreen("/map"))
                 .catch((e) => setMessage(String(e)));
             },
           },
@@ -214,11 +234,15 @@ export default function Record() {
     }
   }
   async function pause() {
+    if (busy) return;
+    setBusy(true);
     try {
       setTrack(await pauseRecording());
       setMessage("Paused. Distance and time are not being added.");
     } catch (e) {
       setMessage(String(e));
+    } finally {
+      setBusy(false);
     }
   }
   async function finish() {
@@ -227,6 +251,7 @@ export default function Record() {
     try {
       const completed = await pauseRecording();
       setTrack(completed);
+      setMessage("Paused. Resume to continue recording.");
       if (completed.points.length < 2) {
         Alert.alert(
           "Keep exploring",
@@ -236,7 +261,7 @@ export default function Record() {
       }
       const h: Hike = {
         id: `hike-${Date.now()}`,
-        name: `Hike · ${new Date().toLocaleDateString()}`,
+        name: `Hike · ${new Date().toLocaleDateString()} · ${new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`,
         date: new Date().toISOString(),
         points: completed.points,
         segmentStarts: completed.segmentStarts,
@@ -262,6 +287,19 @@ export default function Record() {
       setBusy(false);
     }
   }
+  const progress =
+    activeRoute && navigation && activeRoute.totalDistanceMeters > 0
+      ? Math.min(
+          100,
+          Math.max(
+            0,
+            100 *
+              (1 -
+                navigation.remainingDistanceMeters /
+                  activeRoute.totalDistanceMeters),
+          ),
+        )
+      : 0;
   const stats = trackStats(track.points, track.segmentStarts),
     seconds = elapsedSeconds(track, now),
     time = `${Math.floor(seconds / 3600) ? `${Math.floor(seconds / 3600)}:` : ""}${String(Math.floor(seconds / 60) % 60).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
@@ -271,26 +309,21 @@ export default function Record() {
         ref={map}
         points={track.points}
         segmentStarts={track.segmentStarts}
-        plannedPoints={
-          activeRoute
-            ? activeRoute.routeCoordinates.map(([latitude, longitude]) => ({
-                latitude,
-                longitude,
-              }))
-            : planned?.points
-        }
+        plannedPoints={routePoints}
+        waypoints={endpoints}
         plannedSegmentStarts={planned?.segmentStarts}
         bottomPadding={panelHeight + insets.bottom + 32}
         location={located}
+        hidePosition={!fresh}
         travelMode={activeRoute?.mode ?? "foot"}
-        traveler={track.points.at(-1)}
+        onFix={setFix}
       />
       <View
         style={{
           position: "absolute",
           top: insets.top + 8,
           left: 16,
-          right: 16,
+          right: __DEV__ ? 76 : 16,
           flexDirection: "row",
           justifyContent: "space-between",
         }}
@@ -299,16 +332,32 @@ export default function Record() {
         <RoundButton
           name="scan-outline"
           label="Fit planned path"
-          onPress={() =>
-            map.current?.fit(
-              activeRoute
-                ? activeRoute.routeCoordinates.map(([latitude, longitude]) => ({
-                    latitude,
-                    longitude,
-                  }))
-                : (planned?.points ?? track.points),
-            )
-          }
+          onPress={() => {
+            setCollapsed(true);
+            setFollowing(false);
+            const path = routePoints.length ? routePoints : track.points;
+            if (path.length > 1) map.current?.fit(path);
+            else if (path.length) map.current?.center(path[0]);
+            else
+              Alert.alert(
+                "No path yet",
+                "Start recording and wait for GPS points.",
+              );
+          }}
+        />
+        <RoundButton
+          name={following ? "navigate" : "locate-outline"}
+          label="Follow my location"
+          onPress={() => {
+            setCollapsed(true);
+            setFollowing(true);
+            if (fresh && fix) map.current?.center(fix);
+            else
+              Alert.alert(
+                "Waiting for GPS",
+                "Check location access for NeoTrail and enable Precise Location.",
+              );
+          }}
         />
         <RoundButton
           name="shield-checkmark-outline"
@@ -375,6 +424,7 @@ export default function Record() {
                   fontVariant: ["tabular-nums"],
                 }}
               >
+                {track.phase === "paused" ? "Paused · " : ""}
                 {time} · {(stats.distance / 1000).toFixed(2)} km
               </T>
               <T style={{ fontSize: 13, color: p.muted }}>
@@ -382,6 +432,13 @@ export default function Record() {
               </T>
             </Press>
           </View>
+          {located && (
+            <T style={{ color: p.muted, textAlign: "center", fontSize: 13 }}>
+              {fresh
+                ? "GPS ±" + Math.ceil(fix?.accuracyMeters ?? 0) + " m"
+                : "Waiting for GPS · Check precise location access"}
+            </T>
+          )}
           {activeRoute && navigation && (
             <View
               style={{
@@ -392,25 +449,63 @@ export default function Record() {
               }}
             >
               <T style={{ fontWeight: "700" }}>
-                {navigation.isOffRoute
-                  ? "You are off the planned path"
-                  : (activeRoute.steps[navigation.currentStepIndex]
-                      ?.instruction ?? "Follow the path")}
+                {track.phase === "paused"
+                  ? "Navigation paused"
+                  : navigation.hasArrived
+                    ? "Destination reached"
+                    : !track.points.length
+                      ? "Route preview"
+                      : navigation.isOffRoute
+                        ? "You are off the planned path"
+                        : (activeRoute.steps[navigation.currentStepIndex]
+                            ?.instruction ?? "Follow the path")}
               </T>
               <T style={{ color: p.muted, fontSize: 13 }}>
-                {(navigation.remainingDistanceMeters / 1000).toFixed(2)} km
-                remaining · ETA {navigation.estimatedArrivalTime} · next{" "}
-                {Math.round(navigation.distanceToNextStepMeters)} m
+                {Math.round(progress)}% ·{" "}
+                {navigation.remainingDistanceMeters < 1000
+                  ? Math.round(navigation.remainingDistanceMeters) + " m"
+                  : (navigation.remainingDistanceMeters / 1000).toFixed(2) +
+                    " km"}{" "}
+                remaining
+                {navigation.isOffRoute
+                  ? " on route · " +
+                    Math.round(navigation.distanceFromRouteMeters ?? 0) +
+                    " m away"
+                  : track.phase === "recording" &&
+                      fresh &&
+                      !navigation.hasArrived
+                    ? " · ETA " +
+                      navigation.estimatedArrivalTime +
+                      " · next " +
+                      Math.round(navigation.distanceToNextStepMeters) +
+                      " m"
+                    : ""}
               </T>
-              {navigation.isOffRoute && (
+              <View
+                style={{
+                  height: 5,
+                  backgroundColor: p.border,
+                  borderRadius: 3,
+                  overflow: "hidden",
+                }}
+              >
+                <View
+                  style={{
+                    height: 5,
+                    backgroundColor: p.olive,
+                    width: `${progress}%`,
+                  }}
+                />
+              </View>
+              {navigation.isOffRoute && track.phase === "recording" && (
                 <Button
                   title="Calculate a new path"
-                  disabled={busy || !track.points.length}
+                  disabled={busy || !fresh || !fix}
                   onPress={() => {
                     setBusy(true);
                     void planRoute(
                       {
-                        source: track.points.at(-1)!,
+                        source: fix!,
                         destination: activeRoute.destinationPoint,
                         kind:
                           activeRoute.routeSource === "road"
@@ -439,6 +534,10 @@ export default function Record() {
                       setMessage,
                     )
                       .then((result) => {
+                        if (!result.choices.length)
+                          throw new Error("No alternate path found.");
+                        lastSample.current = undefined;
+                        setFollowing(false);
                         setRerouted(result.choices[0].route);
                         setMessage("New path calculated.");
                       })
@@ -584,12 +683,16 @@ export default function Record() {
               )}
             </View>
           )}
-          {(!collapsed ||
-            ![
-              "Live GPS navigation is active.",
-              "Recording continues with the screen locked.",
-              "Start to record your hike.",
-            ].includes(message)) && (
+          {(track.phase === "recording" &&
+          !track.points.length &&
+          message === "Live GPS navigation is active."
+            ? false
+            : !collapsed ||
+              ![
+                "Live GPS navigation is active.",
+                "Recording continues with the screen locked.",
+                "Start to record your hike.",
+              ].includes(message)) && (
             <T
               accessibilityLiveRegion="polite"
               style={{

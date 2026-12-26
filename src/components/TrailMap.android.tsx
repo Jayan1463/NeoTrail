@@ -1,3 +1,4 @@
+import { Endpoint, endpointBelow } from "./Endpoint";
 import {
   forwardRef,
   useCallback,
@@ -50,7 +51,8 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
     onPoint,
     location = false,
     travelMode,
-    traveler,
+    hidePosition,
+    onFix,
     bottomPadding = 100,
   },
   ref,
@@ -66,7 +68,7 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
   const [loadError, setLoadError] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [selectedPin, setSelectedPin] = useState<string | null>(null);
-  const hasTraveler = !!traveler;
+
   const imagery = mapType === "satellite" || mapType === "hybrid";
   const missingImageryKey = imagery && !imageryKey;
   const padding = useMemo(
@@ -115,13 +117,24 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
     ready.current = false;
   }, [style, attempt]);
   useEffect(() => {
-    if (!location || hasTraveler) return;
+    if (!location) return;
     let cancelled = false;
     let subscription: Location.LocationSubscription | undefined;
     void Location.watchPositionAsync(
-      { accuracy: Location.Accuracy.High, distanceInterval: 3 },
+      {
+        accuracy: Location.Accuracy.High,
+        distanceInterval: onFix ? 0 : 3,
+        timeInterval: 1500,
+      },
       (fix) => {
-        if (!cancelled) setPosition(fix.coords);
+        if (!cancelled && (!onFix || (fix.coords.accuracy ?? Infinity) <= 50)) {
+          setPosition(fix.coords);
+          onFix?.({
+            ...fix.coords,
+            timestamp: fix.timestamp,
+            accuracyMeters: fix.coords.accuracy ?? undefined,
+          });
+        }
       },
     )
       .then((value) => {
@@ -133,7 +146,7 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
       cancelled = true;
       subscription?.remove();
     };
-  }, [location, hasTraveler]);
+  }, [location, onFix]);
 
   const apply = useCallback((stop: CameraStop) => {
     pending.current = stop;
@@ -152,11 +165,11 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
         easing: "ease",
         padding: {
           top: 140,
-          right: 35,
-          left: 35,
+          right: 74,
+          left: 74,
           bottom: Math.max(
             0,
-            height ? Math.min(bottomPadding, height - 220) : bottomPadding,
+            height ? Math.min(bottomPadding + 65, height - 220) : bottomPadding,
           ),
         },
       });
@@ -189,7 +202,7 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
     () => mapLineData(plannedPoints, plannedSegmentStarts, true),
     [plannedPoints, plannedSegmentStarts],
   );
-  const currentPosition = traveler ?? position;
+  const currentPosition = hidePosition ? undefined : position;
   const travelerIcon =
     travelMode === "driving" || travelMode === "jeep"
       ? "car"
@@ -201,6 +214,21 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
 
   function pin(point: TrackPoint, id: string, title: string, color: string) {
     if (!validMapPoint(point)) return null;
+    if (id.startsWith("waypoint-")) {
+      const start = id === "waypoint-0";
+      const below = endpointBelow(waypoints, start ? 0 : 1);
+      return (
+        <Marker
+          key={id}
+          id={id}
+          lngLat={[point.longitude, point.latitude]}
+          anchor={below ? "top" : "bottom"}
+          accessibilityLabel={title}
+        >
+          <Endpoint start={start} below={below} />
+        </Marker>
+      );
+    }
     return (
       <Marker
         key={id}
@@ -219,7 +247,7 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
               style={{
                 position: "absolute",
                 bottom: 38,
-                width: 150,
+                width: 94,
                 padding: 8,
                 borderRadius: 8,
                 textAlign: "center",
@@ -322,14 +350,15 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
             pin(
               point,
               `waypoint-${i}`,
-              i === 0 ? "Selected start" : "Selected destination",
+              i === 0 ? "Start" : "Destination",
               i === 0 ? p.olive : p.accent,
             ),
           )}
           {!waypoints.length &&
             !!points.length &&
             pin(points[0], "track-start", "Start", p.olive)}
-          {!waypoints.length &&
+          {!travelMode &&
+            !waypoints.length &&
             points.length > 1 &&
             pin(points[points.length - 1], "track-end", "Finish", p.accent)}
           {location && currentPosition && validMapPoint(currentPosition) && (
@@ -345,7 +374,7 @@ export const TrailMap = forwardRef<MapHandle, TrailMapProps>(function TrailMap(
                   width: travelMode ? 44 : 22,
                   height: travelMode ? 44 : 22,
                   borderRadius: 22,
-                  backgroundColor: travelMode ? p.olive : "#2477e8",
+                  backgroundColor: "#1262d6",
                   borderColor: "#fff",
                   borderWidth: 3,
                   alignItems: "center",

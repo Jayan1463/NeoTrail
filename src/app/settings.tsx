@@ -1,5 +1,5 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { Alert, TextInput, View } from "react-native";
-import { router } from "expo-router";
 import { useState } from "react";
 import { useTrail } from "../state/TrailStore";
 import { Button, Icon, Page, Press, T, s } from "../components/UI";
@@ -10,7 +10,7 @@ export default function Settings() {
   const update = (value: Parameters<typeof preferences>[0]) =>
     preferences(value).catch((e) => Alert.alert("Could not save", String(e)));
   return (
-    <Page title="Settings" back={() => router.back()}>
+    <Page title="Settings" back={() => closeScreen("/profile")}>
       <T style={s.section}>YOUR PROFILE</T>
       <View
         style={[

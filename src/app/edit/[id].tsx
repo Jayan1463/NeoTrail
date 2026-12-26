@@ -1,3 +1,4 @@
+import { closeScreen } from "../../services/navigation/closeScreen";
 import { useState } from "react";
 import { Alert, TextInput, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
@@ -13,7 +14,9 @@ export default function Edit() {
     return (
       <Page
         title={ready ? "Trail unavailable" : "Loading…"}
-        back={() => router.back()}
+        back={() =>
+          closeScreen(collection === "routes" ? "/routes" : "/journal")
+        }
       >
         {null}
       </Page>
@@ -36,7 +39,7 @@ function EditForm({
     setBusy(true);
     try {
       await save({ ...hike, name: name.trim(), notes, rating }, collection);
-      router.back();
+      closeScreen(collection === "routes" ? "/routes" : "/journal");
     } catch (e) {
       Alert.alert("Could not save", String(e));
     } finally {
@@ -44,7 +47,10 @@ function EditForm({
     }
   }
   return (
-    <Page title="Edit trail" back={() => router.back()}>
+    <Page
+      title="Edit trail"
+      back={() => closeScreen(collection === "routes" ? "/routes" : "/journal")}
+    >
       <View style={{ gap: 18 }}>
         <T>Name</T>
         <TextInput

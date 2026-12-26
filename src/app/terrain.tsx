@@ -1,6 +1,6 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useEffect, useState } from "react";
 import { Alert, TextInput, View } from "react-native";
-import { router } from "expo-router";
 import * as DocumentPicker from "expo-document-picker";
 import { File } from "expo-file-system";
 import { Button, Page, RoundButton, T } from "../components/UI";
@@ -123,7 +123,7 @@ export default function Terrain() {
         <RoundButton
           name="close"
           label="Close terrain settings"
-          onPress={() => router.back()}
+          onPress={() => closeScreen("/map")}
         />
       }
     >

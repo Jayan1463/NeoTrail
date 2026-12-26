@@ -1,3 +1,4 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useEffect, useState } from "react";
 import { Alert, Share, View } from "react-native";
 import { router } from "expo-router";
@@ -50,7 +51,7 @@ export default function Safety() {
         <RoundButton
           name="close"
           label="Close safety centre"
-          onPress={() => router.back()}
+          onPress={() => closeScreen("/map")}
         />
       }
     >

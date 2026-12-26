@@ -19,6 +19,7 @@ export type TrailMapProps = {
   onPoint?: (point: TrackPoint) => void;
   location?: boolean;
   travelMode?: TravelMode;
-  traveler?: TrackPoint;
+  hidePosition?: boolean;
+  onFix?: (point: TrackPoint) => void;
   bottomPadding?: number;
 };

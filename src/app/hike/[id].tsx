@@ -1,3 +1,4 @@
+import { closeScreen } from "../../services/navigation/closeScreen";
 import { useLocalSearchParams, router } from "expo-router";
 import { Alert, Share, View } from "react-native";
 import { File, Paths } from "expo-file-system";
@@ -17,7 +18,7 @@ export default function HikeDetail() {
     return (
       <Page
         title={ready ? "Hike not found" : "Opening hike…"}
-        back={() => router.back()}
+        back={() => closeScreen(kind === "routes" ? "/routes" : "/journal")}
       >
         <T>This trail is not available in your local library.</T>
       </Page>
@@ -51,9 +52,7 @@ export default function HikeDetail() {
           }
         />
       }
-      back={() =>
-        router.canGoBack() ? router.back() : router.replace("/journal")
-      }
+      back={() => closeScreen(kind === "routes" ? "/routes" : "/journal")}
     >
       <T style={{ color: p.muted, marginBottom: 20 }}>
         {new Date(h.date).toLocaleDateString(undefined, { dateStyle: "long" })}

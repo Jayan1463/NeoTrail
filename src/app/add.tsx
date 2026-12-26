@@ -1,3 +1,4 @@
+import { closeScreen } from "../services/navigation/closeScreen";
 import { useState } from "react";
 import {
   Alert,
@@ -65,7 +66,7 @@ export default function Add() {
           <RoundButton
             name="close"
             label="Close"
-            onPress={() => router.back()}
+            onPress={() => closeScreen("/journal")}
           />
         }
       >

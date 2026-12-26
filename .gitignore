@@ -59,3 +59,6 @@ yarn-error.*
 **/.ceraph/camera-images/_registry.ts
 **/.ceraph/camera-videos/_registry.ts
 **/.ceraph/testid-config.json
+datasets/osm/
+/modules/trailguard-ble/android/build/
+datasets/hydro/

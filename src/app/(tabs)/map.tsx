@@ -84,7 +84,7 @@ export default function MapScreen() {
       <View
         style={{
           position: "absolute",
-          top: insets.top + 8,
+          top: insets.top + (__DEV__ ? 62 : 8),
           left: 16,
           right: 16,
           flexDirection: "row",

@@ -181,7 +181,7 @@ export function Page({
         ) : (
           <View />
         )}
-        <View style={{ flex: 1, justifyContent: "flex-end", flexDirection: "row", alignItems: "center", gap: 10 }}>
+        <View style={{ flex: 1, marginRight: __DEV__ ? 54 : 0, justifyContent: "flex-end", flexDirection: "row", alignItems: "center", gap: 10 }}>
           {actions}
         </View>
       </View>
