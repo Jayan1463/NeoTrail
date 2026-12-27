@@ -62,3 +62,4 @@ yarn-error.*
 datasets/osm/
 /modules/trailguard-ble/android/build/
 datasets/hydro/
+datasets/drive/

@@ -46,11 +46,11 @@ export const operationsProviders: OperationsProviders = {
         timer = setTimeout(() => controller.abort(), 12000);
       try {
         const response = await fetch(
-          `https://api.open-meteo.com/v1/forecast?latitude=${context.latitude}&longitude=${context.longitude}&current=temperature_2m,wind_speed_10m,weather_code&timeformat=unixtime`,
+          `https://api.open-meteo.com/v1/forecast?latitude=${context.latitude}&longitude=${context.longitude}&current=temperature_2m,wind_speed_10m,weather_code&hourly=precipitation_probability,precipitation&forecast_days=2&timeformat=unixtime`,
           { signal: controller.signal },
         );
         if (!response.ok) throw new Error(`Weather HTTP ${response.status}`);
-        const { current } = await response.json();
+        const { current, hourly } = await response.json();
         if (
           !current ||
           !Number.isFinite(current.time) ||
@@ -58,8 +58,26 @@ export const operationsProviders: OperationsProviders = {
           !Number.isFinite(current.wind_speed_10m)
         )
           return null;
+        // Hourly totals describe the interval ending at the given timestamp.
+        const end = (Math.floor(current.time / 3600) + 1) * 3600;
+        const slot = hourly?.time?.indexOf(end);
+        const probability = hourly?.precipitation_probability?.[slot];
+        const amount = hourly?.precipitation?.[slot];
         return {
           value: {
+            ...(Number.isFinite(probability) &&
+            probability >= 0 &&
+            probability <= 100 &&
+            Number.isFinite(amount) &&
+            amount >= 0
+              ? {
+                  precipitation: {
+                    probability,
+                    mm: amount,
+                    endsAt: end * 1000,
+                  },
+                }
+              : {}),
             summary: weatherLabel(current.weather_code),
             temperatureC: current.temperature_2m,
             windKph: current.wind_speed_10m,

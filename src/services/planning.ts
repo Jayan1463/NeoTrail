@@ -6,6 +6,7 @@ import {
   saveImportedWorkspace,
 } from "./import/importStorage";
 import { importTrailText } from "./import/dataImport";
+import { ghatsTrails } from "./import/ghatsTrails";
 import { fetchOverpassTrails } from "./import/overpassTrails";
 import {
   OffTrailRoutingEngine,
@@ -146,16 +147,16 @@ export async function planRoute(
   }
   progress("Calculating terrain routes…");
   await new Promise((resolve) => setTimeout(resolve, 30));
-  if (
+  const needsPaths =
     kind === "trail" &&
-    options.download &&
-    (!dataset ||
-      !dataset.nodes.some(
-        (n) =>
-          Math.abs(n.lat - source.latitude) < 0.04 &&
-          Math.abs(n.lng - source.longitude) < 0.04,
-      ))
-  ) {
+    !dataset?.nodes.some(
+      (n) =>
+        Math.abs(n.lat - source.latitude) < 0.04 &&
+        Math.abs(n.lng - source.longitude) < 0.04,
+    );
+  let bundledPaths = false;
+  let downloadError: unknown;
+  if (needsPaths && options.download) {
     progress("Downloading mapped paths and forest tracks…");
     const midpoint = {
       latitude: (source.latitude + destination.latitude) / 2,
@@ -168,15 +169,35 @@ export async function planRoute(
         Math.ceil(dem.calculateDistanceMeters(source, destination) / 2 + 800),
       ),
     );
-    const trailText = await fetchOverpassTrails(midpoint, radius);
-    workspace = {
-      ...workspace,
-      trailText,
-      trailFormat: "geojson",
-      trailName: "OpenStreetMap paths and tracks",
-    };
-    dataset = importTrailText(trailText, "geojson", dem, workspace.trailName);
-    await saveImportedWorkspace(workspace);
+    let trailText: string | undefined;
+    try {
+      trailText = await fetchOverpassTrails(midpoint, radius);
+    } catch (error) {
+      if (!regional || mode !== "trekking") throw error;
+      downloadError = error;
+    }
+    cancelled();
+    if (trailText) {
+      workspace = {
+        ...workspace,
+        trailText,
+        trailFormat: "geojson",
+        trailName: "OpenStreetMap paths and tracks",
+      };
+      dataset = importTrailText(trailText, "geojson", dem, workspace.trailName);
+      await saveImportedWorkspace(workspace);
+    }
+  }
+  if (
+    needsPaths &&
+    (!options.download || downloadError) &&
+    regional &&
+    mode === "trekking"
+  ) {
+    progress("Loading offline Western Ghats paths…");
+    dataset = ghatsTrails(dem);
+    bundledPaths = !!dataset;
+    if (!dataset && downloadError) throw downloadError;
   }
   if (kind === "trail" && !dataset) {
     throw new Error(
@@ -240,7 +261,7 @@ export async function planRoute(
     ),
   }));
   const resolution = dem.getDataset().resolutionMeters;
-  const dataSummary = `${dem.getMetadata().dataset} · ${Math.round(resolution)} m grid${workspace.overlaySource ? ` · ${workspace.overlaySource}` : " · land cover unavailable"}`;
+  const dataSummary = `${bundledPaths ? "© OpenStreetMap contributors · Dec 2026 · access unverified · " : ""}${dem.getMetadata().dataset} · ${Math.round(resolution)} m grid${workspace.overlaySource ? ` · ${workspace.overlaySource}` : " · land cover unavailable"}`;
   for (const item of choices) {
     item.route.warnings = [
       ...(item.route.warnings ?? []),

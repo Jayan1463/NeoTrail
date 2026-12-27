@@ -21,6 +21,7 @@ export interface WeatherReport {
   summary: string;
   temperatureC?: number;
   windKph?: number;
+  precipitation?: { probability: number; mm: number; endsAt: number };
   warnings?: string[];
 }
 

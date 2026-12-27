@@ -13,7 +13,7 @@ const advice = {
   Help: "Emergency facilities. Availability unverified.",
   Rest: "Campsites, huts and shelters. Check access and overnight permission.",
   Water: "Springs and drinking water points. Potability and flow unverified.",
-  Places: "Cities, towns, peaks and viewpoints.",
+  Places: "Cities, towns, districts, peaks and viewpoints.",
 };
 
 const filters: Record<Category, Record<string, string[]>> = {
